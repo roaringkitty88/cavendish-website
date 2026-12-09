@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cavendish | Agentic Supply Intelligence</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Cavendish: agentic supply intelligence untuk perusahaan logistik dan distributor FMCG. Dibangun oleh pelaku distribusi.">
+<meta name="theme-color" content="#132320">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cavendish | Agentic Supply Intelligence">
+<meta property="og:description" content="Cavendish: agentic supply intelligence untuk perusahaan logistik dan distributor FMCG. Dibangun oleh pelaku distribusi.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-69.7%20-69%20507%20507%22%20%3E%3Crect%20x%3D%22-69.7%22%20y%3D%22-69%22%20width%3D%22507%22%20height%3D%22507%22%20rx%3D%22110%22%20fill%3D%22%232A4540%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M0.3%20184.5A183.5%20183.5%200%201%200%20367.3%20184.5A183.5%20183.5%200%201%200%200.3%20184.5ZM19.8%20184.5A164%20164%200%201%200%20347.8%20184.5A164%20164%200%201%200%2019.8%20184.5Z%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M174.8%2019.5H192.8V185.5H174.8Z%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M84.3%20175.25H283.3V194.75H84.3Z%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M57.3%20185A27%2027%200%201%200%20111.3%20185A27%2027%200%201%200%2057.3%20185Z%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M256.3%20185A27%2027%200%201%200%20310.3%20185A27%2027%200%201%200%20256.3%20185Z%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M225%20113.7A28%2028%200%201%200%20281%20113.7A28%2028%200%201%200%20225%20113.7ZM231%20113.7A22%2022%200%201%200%20275%20113.7A22%2022%200%201%200%20231%20113.7Z%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M86.5%20258.5A28%2028%200%201%200%20142.5%20258.5A28%2028%200%201%200%2086.5%20258.5ZM92.5%20258.5A22%2022%200%201%200%20136.5%20258.5A22%2022%200%201%200%2092.5%20258.5Z%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet">
+<script>
+/* Scroll reveals only run when the browser supports them and the visitor has not asked for reduced motion. */
+(function(){try{if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.className="motion"}catch(e){}})();
+</script>
+<style>
+/* Cavendish website, redesign of 2 Dec 2026.
+   Direction (ui-ux-pro-max): Trust & Authority + Swiss Modernism 2.0 for a consulting firm.
+   Brand stays as decided: green dominant, gold accent, Source Serif 4 body, Helvetica display, stepped-line pattern. */
+:root{
+  --green:#2A4540; --deep:#1C2E2A; --ink:#132320;
+  --gold:#B49B72; --gold-soft:#D9C9A8; --logo:#BF9B56;
+  --mist:#EEF1EC; --sage:#A9B8B1; --sage-2:#C9D0CB;
+  --wordmark:"Archivo","Arial Narrow",Arial,sans-serif;
+  --display:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --body:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='96'%3E%3Cpath d='M14 0 L0 8 V48 L14 56 V96 M14 0 L28 8 V48 L14 56' fill='none' stroke='%23B49B72' stroke-opacity='0.09' stroke-width='1'/%3E%3C/svg%3E");
+  --navh:68px;
+  --pad:20px;
+  --r:6px; --r-lg:10px;
+  /* z-index scale */
+  --z-nav:50; --z-menu:40; --z-skip:60;
+  color-scheme:dark;
+}
+@media (min-width:720px){:root{--pad:40px}}
+
+/* Surface themes. Small accent text switches colour per surface so it always clears 4.5:1. */
+.on-deep {--bg:var(--deep);  --fg:var(--mist); --fg-2:var(--sage-2); --fg-3:var(--sage); --accent:var(--gold);      --num:var(--gold); --line:rgba(180,155,114,.38); --line-soft:rgba(180,155,114,.2); --panel:rgba(42,69,64,.5);  --focus:var(--gold)}
+.on-ink  {--bg:var(--ink);   --fg:var(--mist); --fg-2:var(--sage-2); --fg-3:var(--sage); --accent:var(--gold);      --num:var(--gold); --line:rgba(180,155,114,.38); --line-soft:rgba(180,155,114,.2); --panel:rgba(42,69,64,.45); --focus:var(--gold)}
+.on-green{--bg:var(--green); --fg:var(--mist); --fg-2:var(--sage-2); --fg-3:#B7C4BE;     --accent:var(--gold-soft); --num:var(--gold-soft); --line:rgba(217,201,168,.36); --line-soft:rgba(217,201,168,.2); --panel:rgba(28,46,42,.55); --focus:var(--gold-soft)}
+.on-mist {--bg:var(--mist);  --fg:var(--deep); --fg-2:#2A4540;       --fg-3:#3F5852;     --accent:var(--green);     --num:var(--green); --line:rgba(28,46,42,.28);    --line-soft:rgba(28,46,42,.14);   --panel:#fff;               --focus:var(--deep); color-scheme:light}
+.on-deep,.on-ink,.on-green,.on-mist{background-color:var(--bg);color:var(--fg)}
+.pat{background-image:var(--pattern)}
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--navh) + 12px + env(safe-area-inset-top,0px));-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--deep);color:var(--mist);font-family:var(--body);font-size:18px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg,video{max-width:100%}
+button{font:inherit;color:inherit}
+a,button,summary{touch-action:manipulation}
+:focus-visible{outline:2px solid var(--focus,var(--gold));outline-offset:3px;border-radius:2px}
+h1,h2,h3,h4{font-family:var(--display);font-weight:700;letter-spacing:-.02em;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0;max-width:65ch}
+ul,ol{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left,0px));padding-right:max(var(--pad),env(safe-area-inset-right,0px))}
+.skip{position:absolute;left:var(--pad);top:-80px;z-index:var(--z-skip);background:var(--gold);color:var(--deep);font:700 .95rem var(--display);padding:12px 18px;min-height:44px;display:flex;align-items:center;border-radius:var(--r);text-decoration:none}
+.skip:focus{top:calc(10px + env(safe-area-inset-top,0px))}
+
+/* type */
+.h2{font-size:clamp(1.9rem,3.2vw + .9rem,3.25rem);max-width:24ch}
+.h3xl{font-size:clamp(1.5rem,1.6vw + 1rem,2rem);max-width:22ch}
+h3{font-size:1.2rem;line-height:1.3;letter-spacing:-.01em}
+.lead{font-size:clamp(1.06rem,.5vw + 1rem,1.2rem);color:var(--fg-2);max-width:60ch}
+.muted{color:var(--fg-3)}
+.source{font:.8rem/1.5 var(--display);color:var(--fg-3);max-width:80ch}
+.eyebrow{display:flex;align-items:center;gap:12px;font:600 .95rem/1.3 var(--display);color:var(--accent)}
+.eyebrow .no{font-variant-numeric:tabular-nums}
+.eyebrow .no::after{content:"";display:inline-block;width:28px;height:1px;background:currentColor;vertical-align:middle;margin-left:12px}
+.eyebrow.plain::before{content:"";width:28px;height:1px;background:currentColor;flex:none}
+
+/* sections */
+.sec{padding-block:clamp(72px,9vw,128px);position:relative}
+.sec > .wrap > .shead{display:grid;gap:20px;padding-top:28px;border-top:1px solid var(--line)}
+.split{display:grid;gap:48px}
+@media (min-width:940px){.split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:start}}
+.stack{display:grid;gap:20px;align-content:start}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:var(--r);border:1px solid transparent;font:700 .95rem/1.2 var(--display);text-decoration:none;cursor:pointer;transition:background-color .2s ease-out,border-color .2s ease-out,color .2s ease-out}
+.btn.primary{background:var(--gold);color:var(--deep)}
+.btn.primary:hover{background:var(--gold-soft)}
+.btn.ghost{border-color:var(--line);color:var(--fg);background:transparent}
+.btn.ghost:hover{border-color:var(--accent);background:rgba(180,155,114,.1)}
+.btn .arr{transition:transform .2s ease-out}
+.btn:hover .arr{transform:translateX(3px)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:var(--z-nav);padding-top:env(safe-area-inset-top,0px);background:rgba(19,35,32,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(180,155,114,.22);--focus:var(--gold)}
+.nav .wrap{display:flex;align-items:center;gap:16px;height:var(--navh);position:relative}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;min-height:44px}
+.brand svg{width:32px;height:32px;color:var(--logo);flex:none}
+.brand span{font-family:var(--wordmark);font-stretch:125%;font-weight:600;letter-spacing:.06em;font-size:1rem;color:var(--mist)}
+.links{display:none}
+.links a:not(.btn){text-decoration:none;color:var(--sage-2);font:500 .95rem var(--display);transition:color .2s ease-out}
+.links a:not(.btn):hover,.links a[aria-current="true"]{color:var(--gold-soft)}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:10px}
+.lang{display:inline-flex;border:1px solid rgba(180,155,114,.38);border-radius:var(--r);overflow:hidden}
+.lang button{appearance:none;background:none;border:0;cursor:pointer;min-width:44px;min-height:44px;font:700 .8rem var(--display);letter-spacing:.04em;color:var(--gold-soft);transition:background-color .2s ease-out,color .2s ease-out}
+.lang button:hover{background:rgba(180,155,114,.14)}
+.lang button[aria-pressed="true"]{background:var(--gold);color:var(--deep)}
+.lang button:focus-visible{outline-offset:-3px}
+.nav .cta{display:none;min-height:44px;padding:10px 16px;font-size:.88rem}
+.burger{appearance:none;background:none;border:1px solid rgba(180,155,114,.38);border-radius:var(--r);width:44px;height:44px;display:grid;place-items:center;cursor:pointer;color:var(--mist);transition:border-color .2s ease-out}
+.burger:hover{border-color:var(--gold)}
+.burger svg{width:22px;height:22px}
+.burger .x,.burger[aria-expanded="true"] .bars{display:none}
+.burger[aria-expanded="true"] .x{display:block}
+.links.open{display:flex;flex-direction:column;position:absolute;z-index:var(--z-menu);top:100%;left:0;right:0;background:var(--ink);border-bottom:1px solid rgba(180,155,114,.38);padding:4px var(--pad) 20px;box-shadow:0 24px 40px rgba(0,0,0,.35)}
+.links.open a:not(.btn){display:flex;align-items:center;min-height:52px;border-bottom:1px solid rgba(180,155,114,.2);font-size:1.05rem}
+.links.open .btn{margin-top:16px}
+@media (min-width:720px){.nav .cta{display:inline-flex}.links .m-only{display:none}}
+@media (min-width:980px){
+  .burger{display:none}
+  .links,.links.open{display:flex;flex-direction:row;position:static;gap:28px;margin-left:24px;padding:0;background:none;border:0;box-shadow:none}
+  .links a:not(.btn),.links.open a:not(.btn){display:inline-flex;align-items:center;min-height:44px;border:0;font-size:.95rem}
+  .links a[aria-current="true"]{box-shadow:inset 0 -2px 0 var(--gold)}
+}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 76% 38%,#2B4A43 0%,var(--deep) 46%,var(--ink) 100%);--fg:var(--mist);--fg-2:#D3D9D4;--fg-3:var(--sage);--accent:var(--gold);--line:rgba(180,155,114,.38);--line-soft:rgba(180,155,114,.2);--focus:var(--gold)}
+.hero .wrap{position:relative;z-index:2;display:grid;gap:48px;padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(56px,8vw,104px)}
+@media (min-width:1020px){.hero .wrap{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:center;min-height:calc(100svh - var(--navh))}}
+.hero h1{font-size:clamp(2.3rem,4.2vw + 1.3rem,4.25rem);line-height:1.04;max-width:15ch;margin-top:20px}
+.hero h1 .gold{color:var(--gold)}
+.hero .lead{margin-top:24px;max-width:50ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.facts{list-style:none;padding:0;margin-top:40px;border-top:1px solid var(--line-soft);font:.92rem/1.45 var(--display);color:var(--sage-2);max-width:62ch}
+.facts li{padding:12px 0 12px 20px;border-bottom:1px solid var(--line-soft);position:relative}
+.facts li::before{content:"";position:absolute;left:2px;top:1.25em;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.facts strong{color:var(--mist);font-weight:700}
+.hero-mark{position:absolute;z-index:1;pointer-events:none;top:50%;right:-62vw;width:min(150vw,900px);aspect-ratio:1;transform:translateY(-50%);opacity:.3}
+@media (min-width:1020px){.hero-mark{right:-16vw;width:min(72vw,980px);opacity:.5}}
+.hero-mark svg{width:100%;height:100%;overflow:visible;max-width:none}
+.beam{transform-box:view-box;transform-origin:center}
+.motion .beam{animation:sway 11s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+
+/* shift log: the product demo */
+.log{font-family:var(--display);border:1px solid var(--line);border-radius:var(--r-lg);background:rgba(19,35,32,.9);overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.28)}
+.log header{display:flex;justify-content:space-between;align-items:baseline;gap:6px 12px;flex-wrap:wrap;padding:14px 18px;border-bottom:1px solid var(--line)}
+.log header strong{font-weight:700}
+.log header span{color:var(--sage);font-size:.82rem}
+.log ol{list-style:none;padding:6px 0}
+.log li{display:grid;grid-template-columns:50px 84px minmax(0,1fr);gap:10px;padding:9px 18px;font-size:.9rem;line-height:1.45;border-left:3px solid transparent;transition:background-color .4s ease-out,border-color .4s ease-out}
+.log time{font-variant-numeric:tabular-nums;color:var(--gold);font-weight:600}
+.log .who{color:var(--sage)}
+.log li.now{background:rgba(180,155,114,.12);border-left-color:var(--gold)}
+.log footer{padding:12px 18px 14px;border-top:1px solid var(--line);color:var(--sage);font-size:.82rem;line-height:1.5}
+@media (max-width:520px){.log li{grid-template-columns:46px minmax(0,1fr)}.log .who,.log li span:last-child{grid-column:2}}
+
+/* 01 problem */
+.stat{display:flex;gap:16px 40px;flex-wrap:wrap}
+.stat div{display:flex;flex-direction:column;gap:4px}
+.stat b{font:700 clamp(2.4rem,3vw + 1.4rem,3.25rem)/1.05 var(--display);letter-spacing:-.02em;color:var(--num);font-variant-numeric:tabular-nums}
+.stat small{font:.88rem/1.4 var(--display);color:var(--fg-3);max-width:24ch}
+.gdp svg{width:100%;height:auto;display:block}
+.l-en{display:none!important}
+html[lang="en"] .l-id{display:none!important}
+html[lang="en"] .l-en{display:block!important}
+.ledger{list-style:none;padding:0;border-bottom:1px solid var(--line-soft)}
+.ledger li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;padding:26px 0;border-top:1px solid var(--line-soft)}
+.ledger li:first-child{border-top-color:var(--line)}
+.ledger .n{font:700 .9rem/1.6 var(--display);color:var(--accent);font-variant-numeric:tabular-nums;padding-top:2px}
+.ledger h3{font-size:1.3rem;margin-bottom:6px}
+
+/* 02 agents (light surface, dark cards) */
+.agents{display:grid;gap:16px;margin-top:48px}
+@media (min-width:760px){.agents{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+.agent{background:var(--deep);color:var(--mist);border-radius:var(--r-lg);padding:28px;display:flex;flex-direction:column;gap:14px;--focus:var(--gold)}
+@media (min-width:1020px){.agent{padding:36px}}
+.agent header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.agent .tag{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font:600 .88rem var(--display);color:var(--gold)}
+.agent .tag em{font-style:normal;font-size:.78rem;border:1px solid rgba(180,155,114,.6);border-radius:999px;padding:2px 10px;color:var(--gold-soft)}
+.agent h3{font-size:clamp(1.7rem,1.4vw + 1.3rem,2.2rem);letter-spacing:-.02em}
+.agent p{color:var(--sage-2)}
+.agent .ask{margin-top:auto;padding-top:16px;border-top:1px solid rgba(180,155,114,.38);font:.92rem/1.5 var(--display);color:var(--sage-2)}
+.agent .ask b{display:block;font-weight:700;color:var(--mist);margin-bottom:4px}
+.pix{width:52px;height:52px;flex:none;display:block}
+.tools{display:grid;gap:24px;margin-top:64px;padding-top:28px;border-top:1px solid var(--line)}
+@media (min-width:940px){.tools{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px}}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips li{font:600 .92rem var(--display);padding:9px 16px;border:1px solid var(--line);border-radius:999px;color:var(--fg-2);display:flex;align-items:center;gap:9px}
+.chips li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
+
+/* 03 how: three plain steps */
+.steps{list-style:none;padding:0;margin-top:48px;display:grid;border-top:1px solid var(--line)}
+.step{padding:26px 0;border-bottom:1px solid var(--line-soft);display:grid;gap:10px;align-content:start}
+.step .num{font:700 .9rem/1.6 var(--display);color:var(--accent);font-variant-numeric:tabular-nums}
+.step h3{font-size:1.35rem}
+.step .muted{font-size:1rem}
+@media (min-width:940px){.steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 48px;border-top:0}.step{border-top:1px solid var(--line);border-bottom:0;padding:24px 0 0}}
+
+/* 04 proof */
+.cases{margin-top:clamp(56px,7vw,88px);display:grid;gap:20px}
+.cases-head{display:grid;gap:16px;margin-bottom:12px}
+.results{display:grid;gap:36px 40px}
+@media (min-width:940px){.results{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.result{border-top:1px solid var(--line);padding-top:24px;min-width:0}
+.result h3{font-size:clamp(1.3rem,.8vw + 1.1rem,1.55rem);line-height:1.2;margin-bottom:14px}
+.case-role{font:600 .95rem var(--display);color:var(--accent);margin-bottom:10px}
+.case-list{margin-top:18px;padding-left:1.15em;display:grid;gap:10px}
+.case-list li::marker{color:var(--accent)}
+
+/* 05 support */
+.support{display:grid;gap:16px;margin-top:44px}
+@media (min-width:760px){.support{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+.support > div{border:1px solid var(--line);border-radius:var(--r-lg);padding:28px;background:var(--panel);display:grid;gap:14px;align-content:start}
+.support h3{font-size:1.3rem}
+.support ul{padding-left:1.15em;color:var(--fg-2);display:grid;gap:8px}
+.support li::marker{color:var(--accent)}
+
+/* 06 data */
+.vault{margin:0;border-top:1px solid var(--line)}
+.vault div{display:grid;gap:4px 24px;padding:20px 0;border-bottom:1px solid var(--line-soft)}
+@media (min-width:560px){.vault div{grid-template-columns:130px minmax(0,1fr);align-items:baseline}}
+.vault dt{font:700 .9rem var(--display);color:var(--accent)}
+.vault dd{margin:0}
+.shead > .vault,.shead > .faq{border-top:0}
+.shead > .vault div:first-child{padding-top:0}
+
+/* 07 why */
+.name{display:grid;gap:28px;margin-top:8px}
+@media (min-width:760px){.name{grid-template-columns:160px minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:center}}
+.name > svg{width:112px;height:112px;color:var(--logo)}
+@media (min-width:760px){.name > svg{width:160px;height:160px}}
+.reasons{display:grid;gap:28px 24px;margin-top:64px}
+@media (min-width:640px){.reasons{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1080px){.reasons{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.reason{border-top:1px solid var(--line);padding-top:22px;min-width:0}
+.reason .pix{width:40px;height:40px;margin-bottom:18px}
+.reason h3{font-size:1.25rem;margin-bottom:10px}
+.reason p{font-size:1rem}
+.sim{margin-top:clamp(64px,8vw,104px);padding-top:28px;border-top:1px solid var(--line)}
+.sim .stat{margin-top:28px}
+.sim .source{margin-top:16px}
+
+/* 08 faq */
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line-soft)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:64px;padding:16px 0;font:600 clamp(1.05rem,.6vw + .95rem,1.22rem)/1.35 var(--display);transition:color .2s ease-out}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{color:var(--gold-soft)}
+.faq summary::after{content:"";flex:none;width:14px;height:14px;background:linear-gradient(var(--gold),var(--gold)) center/100% 2px no-repeat,linear-gradient(var(--gold),var(--gold)) center/2px 100% no-repeat;transition:transform .2s ease-out}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 22px;color:var(--fg-2)}
+
+/* closing */
+.closing{overflow:hidden}
+.closing .wrap{position:relative;z-index:2}
+.closing .h2{margin-top:20px;max-width:16ch;font-size:clamp(2.2rem,4vw + 1rem,4rem)}
+.closing .lead{margin-top:22px}
+.contact{margin:40px 0 0;display:flex;gap:16px 56px;flex-wrap:wrap;font:.95rem/1.5 var(--display);color:var(--fg-3);padding-top:24px;border-top:1px solid var(--line-soft);max-width:62ch}
+.contact dt{color:var(--mist);font-weight:700}
+.contact dd{margin:0}
+.contact .mail{user-select:all;-webkit-user-select:all}
+.close-rings{position:absolute;z-index:1;right:-30%;top:50%;transform:translateY(-50%);width:min(820px,150vw);aspect-ratio:1;max-width:none;opacity:.5;pointer-events:none}
+@media (max-width:939px){.close-rings{right:-80%;opacity:.3}}
+
+/* footer */
+footer.site{background:var(--ink);border-top:1px solid rgba(180,155,114,.22);color:var(--sage);font:.88rem/1.5 var(--display);--focus:var(--gold)}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center;padding-top:32px;padding-bottom:max(36px,env(safe-area-inset-bottom,0px))}
+.lockup{display:flex;align-items:center;gap:14px;text-decoration:none;min-height:44px}
+.lockup svg{width:44px;height:44px;color:var(--logo);flex:none}
+.lockup .wm{font-family:var(--wordmark);font-stretch:125%;font-weight:600;letter-spacing:.06em;font-size:1.15rem;color:var(--mist);display:block;line-height:1.1}
+.lockup .tl{display:block;font:700 .8rem var(--display);color:var(--logo);margin-top:4px}
+.fmeta{display:flex;flex-direction:column;gap:4px}
+
+/* scroll reveal: one quiet fade per block, once */
+.motion .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease-out,transform .6s ease-out}
+.motion .rv.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+@media print{
+  .nav,.hero-mark,.close-rings{display:none}
+  .motion .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-k="skip">Lewati ke konten</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="mark" viewBox="0.3 1 367 367"><g fill="currentColor"><path fill-rule="evenodd" d="M0.3 184.5A183.5 183.5 0 1 0 367.3 184.5A183.5 183.5 0 1 0 0.3 184.5ZM19.8 184.5A164 164 0 1 0 347.8 184.5A164 164 0 1 0 19.8 184.5Z"/><path fill-rule="evenodd" d="M174.8 19.5H192.8V185.5H174.8Z"/><path fill-rule="evenodd" d="M84.3 175.25H283.3V194.75H84.3Z"/><path fill-rule="evenodd" d="M57.3 185A27 27 0 1 0 111.3 185A27 27 0 1 0 57.3 185Z"/><path fill-rule="evenodd" d="M256.3 185A27 27 0 1 0 310.3 185A27 27 0 1 0 256.3 185Z"/><path fill-rule="evenodd" d="M225 113.7A28 28 0 1 0 281 113.7A28 28 0 1 0 225 113.7ZM231 113.7A22 22 0 1 0 275 113.7A22 22 0 1 0 231 113.7Z"/><path fill-rule="evenodd" d="M86.5 258.5A28 28 0 1 0 142.5 258.5A28 28 0 1 0 86.5 258.5ZM92.5 258.5A22 22 0 1 0 136.5 258.5A22 22 0 1 0 92.5 258.5Z"/></g></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Cavendish"><svg aria-hidden="true"><use href="#mark"/></svg><span>CAVENDISH</span></a>
+    <nav class="links" id="menu" aria-label="Utama" data-ka="nav">
+      <a href="#masalah" data-k="nav1">Masalah</a>
+      <a href="#tim" data-k="nav3">Tim agen</a>
+      <a href="#cara" data-k="nav4">Cara kerja</a>
+      <a href="#bukti" data-k="nav2">Bukti</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn primary m-only" href="#kontak" data-k="navcta">Jadwalkan diagnosis</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" id="lang-id" aria-pressed="true" aria-label="Bahasa Indonesia">ID</button>
+        <button type="button" id="lang-en" aria-pressed="false" aria-label="English">EN</button>
+      </div>
+      <a class="btn primary cta" href="#kontak" data-k="navcta">Jadwalkan diagnosis</a>
+      <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Buka menu" data-ka="menu">
+        <svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- Hero: the promise on the left, a working day of the agents on the right -->
+<section class="hero" id="hero">
+  <div class="hero-mark" aria-hidden="true">
+    <svg viewBox="-500 -500 1000 1000" fill="none">
+      <g stroke="#B49B72" stroke-width="1">
+        <circle r="480" stroke-width="12" stroke-opacity=".3" stroke-dasharray="1 24.133"/>
+        <circle r="455" stroke-opacity=".16"/>
+        <circle r="340" stroke-opacity=".26" stroke-dasharray="2 8"/>
+      </g>
+      <g fill="#BF9B56">
+        <g transform="scale(2.1) translate(-183.8 -184.5)">
+          <path fill-rule="evenodd" fill-opacity=".2" d="M0.3 184.5A183.5 183.5 0 1 0 367.3 184.5A183.5 183.5 0 1 0 0.3 184.5ZM19.8 184.5A164 164 0 1 0 347.8 184.5A164 164 0 1 0 19.8 184.5Z"/>
+          <path fill-opacity=".4" d="M174.8 19.5H192.8V185.5H174.8Z"/>
+          <g fill-opacity=".5">
+            <path fill-rule="evenodd" d="M225 113.7A28 28 0 1 0 281 113.7A28 28 0 1 0 225 113.7ZM231 113.7A22 22 0 1 0 275 113.7A22 22 0 1 0 231 113.7Z"/>
+            <path fill-rule="evenodd" d="M86.5 258.5A28 28 0 1 0 142.5 258.5A28 28 0 1 0 86.5 258.5ZM92.5 258.5A22 22 0 1 0 136.5 258.5A22 22 0 1 0 92.5 258.5Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="beam" fill="#BF9B56">
+        <g transform="scale(2.1) translate(-183.8 -185)">
+          <path d="M84.3 175.25H283.3V194.75H84.3Z"/>
+          <path d="M57.3 185A27 27 0 1 0 111.3 185A27 27 0 1 0 57.3 185Z"/>
+          <path d="M256.3 185A27 27 0 1 0 310.3 185A27 27 0 1 0 256.3 185Z"/>
+        </g>
+      </g>
+    </svg>
+  </div>
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="eyebrow plain" data-k="desc">Agentic Supply Intelligence, dibangun oleh pelaku distribusi</p>
+      <h1 data-k="h1">Tim agen AI back office untuk <span class="gold">logistik, distribusi, dan perdagangan umum</span> Anda.</h1>
+      <p class="lead" data-k="hsub">Cavendish menyiapkan agen AI yang mengerjakan input PO, SO dan SPK, rekap pengiriman, penagihan piutang, dan laporan mingguan. Mereka bekerja di kanal kerja mana pun yang sudah Anda pakai, dengan aturan tertulis dan batas wewenang yang Anda tentukan.</p>
+      <div class="ctas">
+        <a class="btn primary" href="#kontak"><span data-k="cta1">Jadwalkan sesi diagnosis</span> <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn ghost" href="#cara" data-k="cta2">Lihat cara kerjanya</a>
+      </div>
+      <ul class="facts">
+        <li data-k="ps1">Dibangun dan diuji di <strong>Troy Meat Store</strong></li>
+        <li data-k="ps2">Untuk perusahaan logistik dan distributor FMCG</li>
+        <li data-k="ps3">Bekerja di ruang kerja mana pun yang sudah Anda pakai (WhatsApp, Google Sheets, Slack)</li>
+      </ul>
+    </div>
+    <div class="log" role="group" aria-label="Ilustrasi satu hari kerja tim agen" data-ka="log">
+      <header><strong data-k="logt">Log shift hari ini</strong><span data-k="logs">Ilustrasi alur harian</span></header>
+      <ol id="shift">
+        <li><time>07:55</time><span class="who">Ops</span><span data-k="l1">Cek sesi WhatsApp: semua agen aktif</span></li>
+        <li><time>08:12</time><span class="who">Ops</span><span data-k="l2">PO hotel masuk dalam PDF, dicatat ke database penjualan, SPK dibuat</span></li>
+        <li><time>08:40</time><span class="who" data-k="wcol">Penagihan</span><span data-k="l3">Pengingat H-3 jatuh tempo terkirim ke enam pelanggan</span></li>
+        <li><time>10:05</time><span class="who">Ops</span><span data-k="l4">Instruksi ambil barang dikirim ke gudang pihak ketiga</span></li>
+        <li><time>11:30</time><span class="who" data-k="wcol2">Penagihan</span><span data-k="l5">Pelanggan janji bayar Jumat: dicatat, pengingat dihentikan</span></li>
+        <li><time>13:00</time><span class="who" data-k="wana">Analis</span><span data-k="l6">Selisih rekap B2C ditemukan, admin diminta konfirmasi</span></li>
+        <li><time>15:30</time><span class="who">Ops</span><span data-k="l7">Rekap pengiriman: semua SPK hari ini selesai</span></li>
+        <li><time>16:45</time><span class="who">Marketing</span><span data-k="l8">Draf promo minggu depan menunggu persetujuan pemilik</span></li>
+      </ol>
+      <footer data-k="logf">Setiap komitmen harga, diskon, dan tenor tetap menunggu persetujuan manusia.</footer>
+    </div>
+  </div>
+</section>
+
+<!-- 01 Problem -->
+<section class="sec on-deep pat" id="masalah">
+  <div class="wrap">
+    <header class="shead">
+      <p class="eyebrow"><span class="no">01</span><span data-k="nav1">Masalah</span></p>
+      <h2 class="h2" data-k="pt">Distribusi tersendat di meja admin, bukan di jalan.</h2>
+    </header>
+    <div class="split" style="margin-top:40px">
+      <div class="stack">
+        <p class="lead" data-k="pl">Biaya logistik Indonesia termasuk yang tertinggi di kawasan. Sebagian besar ada di truk dan gudang, tetapi sebagian lagi adalah pekerjaan administrasi yang dikerjakan manual setiap hari.</p>
+        <div class="stat" style="margin-top:12px">
+          <div><b data-k="st1b">14,29%</b><small data-k="s1">biaya logistik nasional terhadap PDB</small></div>
+          <div><b data-k="st2b">2,30%</b><small data-k="s2">dari PDB adalah biaya administrasi logistik</small></div>
+        </div>
+        <div class="gdp"><svg viewBox="0 0 440 64" role="img" aria-label="Biaya logistik 14,29% PDB, termasuk administrasi 2,30%" class="l-id">
+<rect x="0" y="30" width="436.0" height="28" rx="4" fill="rgba(169,184,177,0.35)"/>
+<rect x="0" y="30" width="70.2" height="28" rx="4" fill="#B49B72"/>
+<rect x="70.2" y="30" width="2" height="28" fill="#1C2E2A"/>
+<text x="0.0" y="18.0" font-size="14.9" fill="#B49B72" text-anchor="start" font-weight="600" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">Administrasi 2,30%</text>
+<text x="436.0" y="18.0" font-size="14.9" fill="#EEF1EC" text-anchor="end" font-weight="400" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">Total biaya logistik 14,29% PDB</text>
+</svg>
+<svg viewBox="0 0 440 64" role="img" aria-label="Logistics cost 14.29% of GDP, of which administration 2.30%" class="l-en">
+<rect x="0" y="30" width="436.0" height="28" rx="4" fill="rgba(169,184,177,0.35)"/>
+<rect x="0" y="30" width="70.2" height="28" rx="4" fill="#B49B72"/>
+<rect x="70.2" y="30" width="2" height="28" fill="#1C2E2A"/>
+<text x="0.0" y="18.0" font-size="14.9" fill="#B49B72" text-anchor="start" font-weight="600" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">Administration 2.30%</text>
+<text x="436.0" y="18.0" font-size="14.9" fill="#EEF1EC" text-anchor="end" font-weight="400" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">Total logistics cost 14.29% of GDP</text>
+</svg></div>
+        <p class="muted" style="font-size:.98rem" data-k="gdpn">Sekitar satu dari enam rupiah biaya logistik adalah pekerjaan administrasi.</p>
+        <p class="source" data-k="src">Sumber: Kementerian Koordinator Bidang Perekonomian, data 2022, via Databoks Katadata.</p>
+      </div>
+      <ol class="ledger">
+        <li class="rv"><span class="n">01</span><div><h3 data-k="p1t">Order bergantung pada satu admin</h3><p class="muted" data-k="p1">Admin sakit atau sibuk, PO tertunda, SPK terlambat, pengiriman ikut mundur.</p></div></li>
+        <li class="rv"><span class="n">02</span><div><h3 data-k="p2t">Piutang ditagih kalau sempat</h3><p class="muted" data-k="p2">Invoice jatuh tempo lewat begitu saja karena tidak ada yang mengingatkan pelanggan tepat waktu.</p></div></li>
+        <li class="rv"><span class="n">03</span><div><h3 data-k="p3t">Instruksi lisan, laporan terlambat</h3><p class="muted" data-k="p3">Aturan hidup di kepala orang. Laporan mingguan disusun ulang dari nol, dan angkanya sering salah.</p></div></li>
+        <li class="rv"><span class="n">04</span><div><h3 data-k="p4t">Tidak punya tim IT</h3><p class="muted" data-k="p4">Software besar butuh implementasi panjang dan staf IT. Sebagian besar distributor tidak punya keduanya.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 02 Agent team: the one light surface on the page -->
+<section class="sec on-mist" id="tim">
+  <div class="wrap">
+    <header class="shead">
+      <p class="eyebrow"><span class="no">02</span><span data-k="nav3">Tim agen</span></p>
+      <h2 class="h2" data-k="tt">Satu agen, satu pekerjaan.</h2>
+      <p class="lead" data-k="tl">Setiap agen punya tugas tertulis, jadwal rutin, dan daftar hal yang wajib ditanyakan ke manusia. Pekerjaan di luar tugasnya diteruskan ke agen lain, tidak dikerjakan sendiri.</p>
+    </header>
+    <div class="agents">
+      <article class="agent rv">
+        <header><p class="tag"><span><span data-k="agl">Agen</span> 01</span><em data-k="tagcore">Inti</em></p><span class="pix" data-icon="ops"></span></header>
+        <h3>Ops</h3>
+        <p data-k="a1">Input PO ke database, SO untuk pelanggan tanpa PO, SPK, rekap pengiriman, koordinasi gudang pihak ketiga, laporan ke grup penjualan.</p>
+        <div class="ask"><b data-k="th3">Selalu minta persetujuan untuk</b><span data-k="a1b">Pertanyaan harga, kontak baru, perubahan struktur sheet.</span></div>
+      </article>
+      <article class="agent rv">
+        <header><p class="tag"><span><span data-k="agl">Agen</span> 02</span><em data-k="tagcore">Inti</em></p><span class="pix" data-icon="coin"></span></header>
+        <h3 data-k="a2n">Penagihan</h3>
+        <p data-k="a2">Pengingat sebelum jatuh tempo, penagihan invoice lewat jatuh tempo, pencatatan janji bayar, rekap piutang harian dan mingguan.</p>
+        <div class="ask"><b data-k="th3">Selalu minta persetujuan untuk</b><span data-k="a2b">Pesan pertama ke pelanggan, nada yang lebih tegas, rencana cicilan.</span></div>
+      </article>
+      <article class="agent rv">
+        <header><p class="tag"><span><span data-k="agl">Agen</span> 03</span><em data-k="tagadd">Tambahan</em></p><span class="pix" data-icon="mega"></span></header>
+        <h3>Marketing</h3>
+        <p data-k="a3">Draf konten dan promo, kalender posting, rekap hasil kampanye.</p>
+        <div class="ask"><b data-k="th3">Selalu minta persetujuan untuk</b><span data-k="a3b">Setiap posting dan promo sebelum terbit.</span></div>
+      </article>
+      <article class="agent rv">
+        <header><p class="tag"><span><span data-k="agl">Agen</span> 04</span></p><span class="pix" data-icon="chart"></span></header>
+        <h3 data-k="a4n">Analis</h3>
+        <p data-k="a4">Dashboard dan laporan mingguan, pengecekan selisih data, temuan margin dan konsentrasi pelanggan.</p>
+        <div class="ask"><b data-k="th3">Selalu minta persetujuan untuk</b><span data-k="a4b">Perubahan angka di sumber data.</span></div>
+      </article>
+    </div>
+    <div class="tools">
+      <div class="stack">
+        <p class="eyebrow plain" data-k="tle">Alat kerja</p>
+        <h3 class="h3xl" data-k="tlt">Tidak ada aplikasi baru untuk dipelajari.</h3>
+      </div>
+      <div>
+        <p class="lead" data-k="tll">Agen bekerja di WhatsApp, Google Sheets, Slack, dan Drive yang sudah Anda pakai. Alat baru hanya ditambahkan jika ada alasan jelas dan Anda setuju.</p>
+        <ul class="chips" aria-label="Alat yang dipakai agen" data-ka="chips">
+          <li>WhatsApp</li><li>Google Sheets</li><li>Slack</li><li>Google Drive</li><li>WhatsApp Business Platform</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 How it works -->
+<section class="sec on-deep" id="cara">
+  <div class="wrap">
+    <header class="shead">
+      <p class="eyebrow"><span class="no">03</span><span data-k="nav4">Cara kerja</span></p>
+      <h2 class="h2" data-k="ct">Dua belas minggu dari diagnosis sampai agen bekerja sendiri.</h2>
+      <p class="lead" data-k="cl">Kami mengukur dulu, baru mengubah. Tidak ada agen yang bekerja sendiri sebelum lulus masa bayangan.</p>
+    </header>
+    <ol class="steps">
+      <li class="step rv"><span class="num">01</span><h3 data-k="s1t">Diagnosis</h3><p class="muted" data-k="s1d">Kami belajar alur sales, gudang, dan penagihan Anda langsung dengan tim, lalu mencatat angka awal.</p></li>
+      <li class="step rv"><span class="num">02</span><h3 data-k="st2">Aturan dan integrasi</h3><p class="muted" data-k="sd2">Aturan, format, kontak, dan playbook ditulis. Yang tadinya lisan menjadi tertulis. Agen lalu tersambung ke WhatsApp, Google Sheets, dan Slack, dan diuji dengan kasus nyata.</p></li>
+      <li class="step rv"><span class="num">03</span><h3 data-k="st3">Masa bayangan dan go-live</h3><p class="muted" data-k="sd3">Agen bekerja di samping staf dan setiap hasilnya dicek. Setelah lulus, agen bekerja sendiri. Tim Anda dilatih dan setiap agen punya panduan tertulis.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 04 Proof -->
+<section class="sec on-green pat" id="bukti">
+  <div class="wrap">
+    <header class="shead">
+      <p class="eyebrow"><span class="no">04</span><span data-k="nav2">Bukti</span></p>
+      <h2 class="h2" data-k="mt">Dibuat oleh pelaku industri, bukan konsultan IT.</h2>
+      <p class="lead" data-k="ml">Kami menjalankan Troy Meat Store, distributor daging sapi untuk hotel, restoran, dan kafe di Jabodetabek. Tim agen Cavendish lahir di sana: menggantikan pekerjaan admin penjualan, penagihan, dan analis bisnis kami sendiri. Kami paham hambatannya karena kami mengalaminya setiap hari.</p>
+    </header>
+    <div class="cases" id="kasus">
+      <div class="cases-head">
+        <h3 class="h3xl" style="max-width:28ch" data-k="cs_t">Tiga hasil dari distributor yang kami jalankan sendiri</h3>
+        <p class="lead" data-k="cs_l">Hasil di bawah adalah keterangan manajemen, bukan hasil audit.</p>
+      </div>
+      <div class="results">
+        <article class="result rv" id="uc1">
+          <p class="case-role" data-k="uc1_r">Pertumbuhan penjualan</p>
+          <h3 data-k="uc1_t">Penjualan naik, biaya operasional turun</h3>
+          <p class="muted" data-k="uc1_s">ASI membaca setiap pesan pelanggan tanpa jeda dan menangani banyak percakapan sekaligus, jadi lebih banyak permintaan yang berubah menjadi order.</p>
+          <ul class="case-list"><li data-k="uc1_2">Biaya operasional turun lewat rute pengiriman yang lebih efisien: BBM dan jam kerja driver berkurang.</li></ul>
+        </article>
+        <article class="result rv" id="uc2">
+          <p class="case-role" data-k="uc2_r">Biaya manajemen</p>
+          <h3 data-k="uc2_t">Pekerjaan admin rutin dikerjakan ASI</h3>
+          <p class="muted" data-k="uc2_s">ASI mempelajari pola kerja tim lebih dulu, lalu mengambil alih pekerjaan admin yang berulang.</p>
+          <ul class="case-list"><li data-k="uc2_1">Salah input data tertangkap sebelum menjadi masalah.</li><li data-k="uc2_2">Laporan kinerja mingguan untuk perusahaan dan untuk ASI sendiri.</li><li data-k="uc2_3">Tim Anda pindah ke pekerjaan yang butuh keputusan manusia.</li></ul>
+        </article>
+        <article class="result rv" id="uc3">
+          <p class="case-role" data-k="uc3_r">Kepuasan pelanggan</p>
+          <h3 data-k="uc3_t">Balasan cepat, pengiriman tepat waktu</h3>
+          <p class="muted" data-k="uc3_s">Pelanggan dibalas saat itu juga dan pengiriman tiba sesuai jadwal.</p>
+          <ul class="case-list"><li data-k="uc3_1">ASI siap membalas 24 jam, 7 hari seminggu.</li><li data-k="uc3_2">Tanpa jeda dan tanpa hari libur.</li></ul>
+        </article>
+      </div>
+    </div>
+    <p class="source" style="margin-top:28px" data-k="rsrc">Sumber: keterangan manajemen Troy Meat Store, 2026. Data perusahaan tidak ditampilkan.</p>
+  </div>
+</section>
+
+<!-- 05 Support -->
+<section class="sec on-deep pat" id="dukungan">
+  <div class="wrap">
+    <header class="shead">
+      <p class="eyebrow"><span class="no">05</span><span data-k="spe">Dukungan</span></p>
+      <h2 class="h2" data-k="bt">Tidak punya tim IT? Kami yang jaga.</h2>
+    </header>
+    <div class="support">
+      <div class="rv">
+        <h3 data-k="b1t">Setiap pagi, sebelum Anda bertanya</h3>
+        <ul>
+          <li data-k="b1a">Pengecekan semua agen dan nomor WhatsApp setiap hari kerja</li>
+          <li data-k="b1b">Sesi WhatsApp terputus dan rutinitas gagal ditangani hari itu juga</li>
+          <li data-k="b1c">Scorecard mingguan per agen dan laporan bulanan ke pemilik</li>
+        </ul>
+      </div>
+      <div class="rv">
+        <h3 data-k="b2t">Tidak tahu harus mulai dari mana?</h3>
+        <ul>
+          <li data-k="b2a">Mulai dari satu sesi diagnosis: kami petakan pekerjaan yang paling banyak makan waktu</li>
+          <li data-k="b2b">Perubahan aturan dan jadwal agen cukup lewat chat</li>
+          <li data-k="b2c">Data tetap di akun WhatsApp, Drive, dan Slack milik perusahaan Anda</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 Data -->
+<section class="sec on-ink" id="data">
+  <div class="wrap">
+    <div class="split shead">
+      <div class="stack">
+        <p class="eyebrow"><span class="no">06</span><span data-k="dve">Data</span></p>
+        <h2 class="h2" data-k="dvt">Data Anda tetap di akun perusahaan Anda.</h2>
+        <p class="lead" data-k="dvl">Agen hanya bekerja dengan akses yang Anda berikan, dan setiap komitmen penting menunggu persetujuan orang yang Anda tunjuk.</p>
+      </div>
+      <dl class="vault">
+        <div class="rv"><dt data-k="v1k">Lokasi</dt><dd data-k="v1">Akun WhatsApp, Drive, dan Slack milik perusahaan Anda</dd></div>
+        <div class="rv"><dt data-k="v2k">Kata sandi</dt><dd data-k="v2">Tidak pernah ditulis di basis pengetahuan agen</dd></div>
+        <div class="rv"><dt data-k="v3k">Akses</dt><dd data-k="v3">Akses kami dicabut saat kontrak selesai</dd></div>
+        <div class="rv"><dt data-k="v4k">Persetujuan</dt><dd data-k="v4">Harga, diskon, tenor, dan kata-kata tagihan yang lebih tegas menunggu persetujuan manusia</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- 07 Why Cavendish -->
+<section class="sec on-green pat" id="nama">
+  <div class="wrap">
+    <header class="shead">
+      <p class="eyebrow"><span class="no">07</span><span data-k="nme">Nama kami</span></p>
+    </header>
+    <div class="name">
+      <svg aria-hidden="true"><use href="#mark"/></svg>
+      <div class="stack">
+        <h2 class="h2" data-k="nt">Kenapa Cavendish?</h2>
+        <p class="lead" data-k="nl">Pada 1798, Henry Cavendish menimbang Bumi dengan seutas benang, dua pasang bola timah, dan kesabaran. Timbangan torsinya menjadi logo kami. Cara kerjanya sama: kami mengukur operasi Anda dengan teliti sebelum mengubah apa pun.</p>
+      </div>
+    </div>
+    <div class="reasons">
+      <div class="reason rv"><span class="pix" data-icon="ops"></span><h3 data-k="wy1t">Dibangun oleh pelaku distribusi</h3><p class="muted" data-k="wy1">Tim agen lahir di Troy Meat Store, distributor yang kami jalankan sendiri.</p></div>
+      <div class="reason rv"><span class="pix" data-icon="search"></span><h3 data-k="wy2t">Ukur dulu, baru ubah</h3><p class="muted" data-k="wy2">Angka awal dicatat saat diagnosis, jadi perubahan bisa dibuktikan, bukan dikira-kira.</p></div>
+      <div class="reason rv"><span class="pix" data-icon="eye"></span><h3 data-k="wy3t">Manusia tetap memutuskan</h3><p class="muted" data-k="wy3">Setiap komitmen harga, diskon, dan tenor tetap menunggu persetujuan manusia.</p></div>
+      <div class="reason rv"><span class="pix" data-icon="lock"></span><h3 data-k="wy4t">Tanpa tim IT sendiri</h3><p class="muted" data-k="wy4">Kami cek semua agen setiap hari kerja dan menangani gangguan hari itu juga.</p></div>
+    </div>
+    <div class="sim" id="efisiensi">
+      <div class="stack">
+        <h3 class="h3xl" style="max-width:30ch" data-k="g3t">Efisiensi 12 bulan: Cavendish dibanding dua admin</h3>
+        <p class="muted" data-k="g3l">Biaya Cavendish turun setelah masa setup selesai, lalu tetap rendah setiap bulan. Mulai bulan ke-4, biaya kumulatifnya lebih rendah dari gaji dua admin, dan selisihnya terus melebar.</p>
+      </div>
+      <div class="stat">
+        <div><b>49%</b><small data-k="sv1">lebih hemat di tahun pertama dibanding dua admin</small></div>
+        <div><b>69%</b><small data-k="sv3">biaya bulanan lebih rendah mulai bulan ke-4</small></div>
+      </div>
+      <p class="source" data-k="g3s">Simulasi, bukan data aktual klien. Angka menunjukkan perbandingan, bukan harga. Pembanding: gaji dua admin dengan upah minimum, belum termasuk BPJS, THR, dan lembur, sehingga selisih sebenarnya bisa lebih besar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 08 FAQ -->
+<section class="sec on-deep" id="faq">
+  <div class="wrap">
+    <div class="split shead">
+      <div class="stack">
+        <p class="eyebrow"><span class="no">08</span><span>FAQ</span></p>
+        <h2 class="h2" data-k="ft">Pertanyaan yang biasa diajukan pemilik</h2>
+      </div>
+      <div class="faq">
+        <details open><summary data-k="q1">Apakah kami harus ganti software?</summary><p data-k="a1q">Tidak. Agen bekerja di WhatsApp, Google Sheets, Slack, dan Drive yang sudah Anda pakai. Alat baru hanya ditambahkan jika ada alasan jelas dan Anda setuju.</p></details>
+        <details><summary data-k="q2">Bagaimana jika agen salah?</summary><p data-k="a2q">Agen tidak pernah berkomitmen soal harga, diskon, tenor, atau kata-kata tagihan yang lebih tegas tanpa persetujuan orang yang Anda tunjuk. Sebelum go-live, agen menjalani masa bayangan: bekerja di samping staf, dan setiap hasilnya dicek.</p></details>
+        <details><summary data-k="q3">Di mana data kami disimpan?</summary><p data-k="a3q">Di akun milik perusahaan Anda. Kata sandi tidak pernah ditulis di basis pengetahuan agen, dan akses kami dicabut saat kontrak selesai.</p></details>
+        <details><summary data-k="q5">Berapa lama sampai terasa hasilnya?</summary><p data-k="a5q">Dua belas minggu sampai agen bekerja sendiri. Angka awal dicatat saat diagnosis, jadi perubahan bisa dibuktikan, bukan dikira-kira.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Closing -->
+<section class="sec closing on-ink" id="kontak">
+  <svg class="close-rings" viewBox="-500 -500 1000 1000" fill="none" aria-hidden="true">
+    <g stroke="#B49B72" stroke-width="1">
+      <circle r="440" stroke-opacity=".25"/><circle r="330" stroke-opacity=".3" stroke-dasharray="2 8"/><circle r="220" stroke-opacity=".35"/>
+      <circle cx="-330" cy="0" r="6" fill="#B49B72" stroke="none"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <p class="eyebrow plain" data-k="cle">Mulai di sini</p>
+    <h2 class="h2" data-k="xt">Mulai dari satu sesi diagnosis.</h2>
+    <p class="lead" data-k="xl">Ceritakan alur order, gudang, dan penagihan Anda. Kami tunjukkan pekerjaan mana yang bisa diambil alih agen lebih dulu, dan angka apa yang akan kita ukur.</p>
+    <div class="ctas">
+      <a class="btn primary" href="mailto:hello@cavendish.co.id"><span data-k="xc">Kirim email ke Cavendish</span> <span class="arr" aria-hidden="true">→</span></a>
+      <a class="btn ghost" id="waLink" href="#kontak" hidden>WhatsApp Cavendish</a>
+    </div>
+    <dl class="contact">
+      <div><dt>Email</dt><dd class="mail">hello@cavendish.co.id</dd></div>
+      <div><dt data-k="xw">Wilayah</dt><dd data-k="xwv">Jakarta, melayani seluruh Indonesia</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <a class="lockup" href="#top" aria-label="Cavendish">
+      <svg aria-hidden="true"><use href="#mark"/></svg>
+      <span><span class="wm">CAVENDISH</span><span class="tl">Agentic Supply Intelligence</span></span>
+    </a>
+    <div class="fmeta">
+      <span data-k="fc">Agentic Supply Intelligence. Dibangun oleh pelaku distribusi.</span>
+      <span>Cavendish, cavendish.co.id</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var d = document, root = d.documentElement;
+  var motion = root.classList.contains("motion");
+  var hasIO = "IntersectionObserver" in window;
+
+  /* ---------- language: Bahasa Indonesia is in the page, English is this dictionary ---------- */
+  var EN = {
+    cs_t: "Three results from the distributor we run ourselves",
+    cs_l: "The results below are statements from management, not audited results.",
+    rsrc: "Source: statements from Troy Meat Store management, 2026. Company data is not shown.",
+    uc1_r: "Sales growth",
+    uc1_t: "Sales up, operating cost down",
+    uc1_s: "ASI reads every customer message without interruption and handles many conversations at once, so more enquiries turn into orders.",
+    uc1_2: "Operating cost fell through better delivery routing: less fuel and fewer driver hours.",
+    uc2_r: "Management cost",
+    uc2_t: "Routine admin work is done by ASI",
+    uc2_s: "ASI first learns how the team works, then takes over the repetitive admin work.",
+    uc2_1: "Data entry mistakes are caught before they become problems.",
+    uc2_2: "A weekly performance report for the company and for ASI itself.",
+    uc2_3: "Your team moves to work that needs human judgement.",
+    uc3_r: "Customer satisfaction",
+    uc3_t: "Prompt replies, on-time delivery",
+    uc3_s: "Customers are answered right away and deliveries arrive on schedule.",
+    uc3_1: "ASI is ready to reply 24 hours a day, 7 days a week.",
+    uc3_2: "No breaks and no days off.",
+    nav1: "Problem",
+    nav2: "Proof",
+    nav3: "Agent team",
+    nav4: "How it works",
+    navcta: "Book a diagnosis",
+    desc: "Agentic Supply Intelligence, built by distribution operators",
+    h1: 'Back Office AI agents for your <span class="gold">logistics, distribution and general tradings</span>.',
+    hsub: "Cavendish sets up AI agents that handle PO entry, sales and work orders, delivery recaps, receivables follow-up and weekly reports. They work inside any workspace channels that you already use, with written rules and approval limits that you set.",
+    cta1: "Book a diagnosis session",
+    cta2: "See how it works",
+    logt: "Today's shift log",
+    logs: "Illustration of a working day",
+    l1: "WhatsApp sessions checked: all agents active",
+    l2: "Hotel PO arrives as a PDF, logged to the sales database, work order created",
+    wcol: "Collection",
+    wcol2: "Collection",
+    wana: "Analyst",
+    l3: "Reminders sent to six customers, three days before due date",
+    l4: "Pickup instruction sent to the third-party warehouse",
+    l5: "Customer promises payment on Friday: logged, reminders paused",
+    l6: "Gap found in the B2C recap, admin asked to confirm",
+    l7: "Delivery recap: every work order for today completed",
+    l8: "Next week's promo draft waiting for the owner's approval",
+    logf: "Every commitment on price, discount or payment terms still waits for a human.",
+    pt: "Distribution stalls at the admin desk, not on the road.",
+    pl: "Indonesia's logistics costs are among the highest in the region. Most of it sits in trucks and warehouses, but part of it is administrative work done by hand every day.",
+    s1: "national logistics cost as a share of GDP",
+    s2: "of GDP is logistics administration cost",
+    src: "Source: Coordinating Ministry for Economic Affairs, 2022 data, via Databoks Katadata.",
+    p1t: "Orders depend on one admin",
+    p1: "When the admin is sick or busy, POs wait, work orders slip and deliveries follow.",
+    p2t: "Receivables get chased when someone has time",
+    p2: "Invoices pass their due date because nobody reminds the customer on time.",
+    p3t: "Verbal instructions, late reports",
+    p3: "Rules live in people's heads. Weekly reports are rebuilt from scratch, and the numbers are often wrong.",
+    p4t: "No IT team",
+    p4: "Big software needs long implementations and IT staff. Most distributors have neither.",
+    mt: "Built by industry operators, not IT consultants.",
+    ml: "We run Troy Meat Store, a beef distributor serving hotels, restaurants and cafés across Greater Jakarta. The Cavendish agent team was born there, taking over our own sales admin, collections and business analyst work. We know the bottlenecks because we live with them every day.",
+    tt: "One agent, one job.",
+    tl: "Every agent has a written job, a routine schedule and a list of things it must ask a human. Work outside its job is passed to another agent, never done on the side.",
+    th3: "Always asks approval for",
+    tagcore: "Core",
+    tagadd: "Add-on",
+    a1: "PO entry to the database, sales orders for customers without a PO, work orders, delivery recaps, third-party warehouse coordination, sales group reports.",
+    a1b: "Price questions, new contacts, changes to sheet structure.",
+    a2n: "Collection",
+    a2: "Reminders before due date, follow-up on overdue invoices, promise-to-pay logging, daily and weekly receivables recaps.",
+    a2b: "First message to a customer, firmer wording, payment plans.",
+    a3: "Content and promo drafts, posting calendar, campaign result recaps.",
+    a3b: "Every post and promotion before it goes out.",
+    a4n: "Analyst",
+    a4: "Dashboards and weekly reports, data mismatch checks, margin and customer concentration findings.",
+    a4b: "Changes to figures in source data.",
+    ct: "Twelve weeks from diagnosis to agents working on their own.",
+    cl: "We measure first, then change. No agent works alone before it passes the shadow period.",
+    s1t: "Diagnosis",
+    s1d: "We learn your sales, warehouse and collection flows directly with your team, then record the baseline numbers.",
+    bt: "No IT team? We've got your back.",
+    b1t: "Every morning, before you ask",
+    b1a: "Every agent and WhatsApp number checked each working day",
+    b1b: "Disconnected WhatsApp sessions and failed routines fixed the same day",
+    b1c: "Weekly scorecard per agent and a monthly report to the owner",
+    b2t: "Don't know where to start?",
+    b2a: "Start with one diagnosis session: we map the work that takes the most time",
+    b2b: "Change an agent's rules or schedule with a chat message",
+    b2c: "Your data stays in your company's own WhatsApp, Drive and Slack accounts",
+    nt: "Why Cavendish?",
+    nl: "In 1798, Henry Cavendish weighed the Earth with a thread, two pairs of lead spheres and patience. His torsion balance is our logo. We work the same way: we measure your operation carefully before we change anything.",
+    ft: "Questions owners usually ask",
+    q1: "Do we have to change our software?",
+    a1q: "No. Agents work in the WhatsApp, Google Sheets, Slack and Drive you already use. New tools are added only with a clear reason and your approval.",
+    q2: "What if an agent makes a mistake?",
+    a2q: "Agents never commit to prices, discounts, payment terms or firmer collection wording without approval from the person you name. Before go-live, every agent runs a shadow period, working beside your staff with every output checked.",
+    q3: "Where is our data kept?",
+    a3q: "In your company's own accounts. Passwords are never written into the agents' knowledge base, and our access is removed when the contract ends.",
+    q5: "How long until we see results?",
+    a5q: "Twelve weeks until agents work on their own. Baseline numbers are recorded during diagnosis, so the change can be proven, not guessed.",
+    xt: "Start with one diagnosis session.",
+    xl: "Tell us how your orders, warehouse and collections run. We will show you which work agents can take over first, and which numbers we will measure.",
+    xw: "Region",
+    xwv: "Jakarta, serving all of Indonesia",
+    xc: "Email Cavendish",
+    fc: "Agentic Supply Intelligence. Built by distribution operators.",
+    gdpn: "About one in six rupiah of logistics cost is administrative work.",
+    st1b: "14.29%",
+    st2b: "2.30%",
+    g3t: "12-month efficiency: Cavendish versus two admins",
+    g3l: "Cavendish's cost drops once setup is done, then stays low every month. From month 4, its cumulative cost is below the pay of two admins, and the gap keeps widening.",
+    sv1: "saved in year one compared with two admins",
+    sv3: "lower monthly cost from month 4",
+    g3s: "Simulation, not actual client data. The figures show a comparison, not prices. Comparison: the pay of two admins at minimum wage, excluding BPJS, THR and overtime, so the real gap may be larger.",
+    ps1: "Built and tested at <strong>Troy Meat Store</strong>",
+    ps2: "For logistics companies and FMCG distributors",
+    ps3: "Works in any workspace that you already use (WhatsApp, Google Sheets, Slack)",
+    agl: "Agent",
+    tle: "Tools",
+    tlt: "No new app to learn.",
+    tll: "The agents work in the WhatsApp, Google Sheets, Slack and Drive you already use. A new tool is added only when there is a clear reason and you agree.",
+    spe: "Support",
+    dve: "Data",
+    dvt: "Your data stays in your company's accounts.",
+    dvl: "Agents work only with the access you give them, and every important commitment waits for approval from the person you appoint.",
+    v1k: "Where",
+    v1: "Your company's own WhatsApp, Drive and Slack accounts",
+    v2k: "Passwords",
+    v2: "Never written into the agents' knowledge base",
+    v3k: "Access",
+    v3: "Our access is removed when the contract ends",
+    v4k: "Approval",
+    v4: "Price, discount, payment terms and firmer collection wording wait for human approval",
+    nme: "Our name",
+    wy1t: "Built by distribution operators",
+    wy1: "The agent team was born at Troy Meat Store, a distributor we run ourselves.",
+    wy2t: "Measure first, then change",
+    wy2: "Baseline numbers are logged during diagnosis, so change can be proven, not guessed.",
+    wy3t: "People still decide",
+    wy3: "Every commitment on price, discount or payment terms still waits for a human.",
+    wy4t: "No IT team of your own needed",
+    wy4: "We check every agent each working day and fix problems the same day.",
+    cle: "Start here",
+    /* added with the 2 Dec 2026 redesign */
+    skip: "Skip to content",
+    st2: "Rules and integration",
+    sd2: "Rules, formats, contacts and playbooks are written down. What used to be verbal becomes written. Agents then connect to WhatsApp, Google Sheets and Slack and are tested on real cases.",
+    st3: "Shadow period and go-live",
+    sd3: "Agents work beside your staff and every output is checked. Once they pass, agents work on their own. Your team is trained and every agent has a written guide."
+  };
+
+  /* text that lives in attributes rather than in elements */
+  var ATTR = {
+    id: { nav: "Utama", log: "Ilustrasi satu hari kerja tim agen", chips: "Alat yang dipakai agen", menuOpen: "Buka menu", menuClose: "Tutup menu",
+          desc: "Cavendish: agentic supply intelligence untuk perusahaan logistik dan distributor FMCG. Dibangun oleh pelaku distribusi." },
+    en: { nav: "Main", log: "Illustration of one working day of the agent team", chips: "Tools the agents work in", menuOpen: "Open menu", menuClose: "Close menu",
+          desc: "Cavendish: agentic supply intelligence for logistics companies and FMCG distributors. Built by distribution operators." }
+  };
+
+  var ID = {};
+  var nodes = d.querySelectorAll("[data-k]");
+  nodes.forEach(function (n) { ID[n.getAttribute("data-k")] = n.innerHTML; });
+  var lang = "id";
+  var burger = d.getElementById("burger"), menu = d.getElementById("menu");
+
+  function setLang(l) {
+    lang = l;
+    var dict = l === "en" ? EN : ID;
+    nodes.forEach(function (n) { var key = n.getAttribute("data-k"); if (dict[key] != null) n.innerHTML = dict[key]; });
+    root.lang = l;
+    d.getElementById("lang-id").setAttribute("aria-pressed", String(l === "id"));
+    d.getElementById("lang-en").setAttribute("aria-pressed", String(l === "en"));
+    d.querySelectorAll("[data-ka]").forEach(function (n) {
+      var key = n.getAttribute("data-ka");
+      if (key !== "menu") n.setAttribute("aria-label", ATTR[l][key]);
+    });
+    burger.setAttribute("aria-label", ATTR[l][burger.getAttribute("aria-expanded") === "true" ? "menuClose" : "menuOpen"]);
+    d.querySelectorAll('meta[name="description"],meta[property="og:description"]').forEach(function (m) { m.setAttribute("content", ATTR[l].desc); });
+    try { localStorage.setItem("cav-lang", l); } catch (e) {}
+  }
+
+  /* ---------- mobile menu ---------- */
+  function setMenu(open) {
+    menu.classList.toggle("open", open);
+    burger.setAttribute("aria-expanded", String(open));
+    burger.setAttribute("aria-label", ATTR[lang][open ? "menuClose" : "menuOpen"]);
+  }
+  burger.addEventListener("click", function () { setMenu(burger.getAttribute("aria-expanded") !== "true"); });
+  menu.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+  d.addEventListener("keydown", function (e) { if (e.key === "Escape" && burger.getAttribute("aria-expanded") === "true") { setMenu(false); burger.focus(); } });
+
+  var saved = "id";
+  try { saved = localStorage.getItem("cav-lang") === "en" ? "en" : "id"; } catch (e) {}
+  setLang(saved);
+  d.getElementById("lang-id").addEventListener("click", function () { setLang("id"); });
+  d.getElementById("lang-en").addEventListener("click", function () { setLang("en"); });
+
+  /* ---------- WhatsApp Cavendish (Niken): put her number here (digits only, e.g. 62812...) to show the button ---------- */
+  var WA_NUMBER = "";
+  var waLink = d.getElementById("waLink");
+  if (WA_NUMBER) {
+    waLink.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent("Halo Niken, saya mau jadwalin sesi konsultasi");
+    waLink.target = "_blank"; waLink.rel = "noopener"; waLink.hidden = false;
+  }
+
+  /* ---------- shift log: a "now" marker walks the day ---------- */
+  var items = d.querySelectorAll("#shift li"), cur = 1;
+  items[cur].classList.add("now");
+  if (motion) setInterval(function () {
+    if (d.hidden) return;
+    items[cur].classList.remove("now"); cur = (cur + 1) % items.length; items[cur].classList.add("now");
+  }, 2200);
+
+  /* ---------- dot-matrix icons ---------- */
+  var ICONS = {
+    ops:   ["0000000","1111100","1000110","1000111","1111111","0110110","0000000"],
+    coin:  ["0011100","0111110","1101011","1100111","1101011","0111110","0011100"],
+    mega:  ["0000011","0001111","1111111","1111111","0001111","0100011","0100000"],
+    chart: ["0000011","0000011","0011011","0011011","1111011","1111011","1111111"],
+    search:["0111000","1000100","1000100","1000100","0111100","0000110","0000011"],
+    eye:   ["0000000","0011100","0100010","1001001","0100010","0011100","0000000"],
+    lock:  ["0011100","0100010","0100010","1111111","1110111","1110111","1111111"]
+  };
+  d.querySelectorAll("[data-icon]").forEach(function (el) {
+    var rows = ICONS[el.getAttribute("data-icon")]; if (!rows) return;
+    var onGreen = !!el.closest(".on-green");
+    var on = onGreen ? "#D9C9A8" : "#B49B72", off = onGreen ? "rgba(217,201,168,.16)" : "rgba(180,155,114,.16)";
+    var s = '<svg viewBox="0 0 70 70" width="100%" height="100%" aria-hidden="true">';
+    rows.forEach(function (row, y) { for (var x = 0; x < 7; x++) s += '<circle cx="' + (x * 10 + 5) + '" cy="' + (y * 10 + 5) + '" r="3.6" fill="' + (row[x] === "1" ? on : off) + '"/>'; });
+    el.innerHTML = s + "</svg>";
+  });
+
+  if (!hasIO) return;
+
+  /* ---------- nav: mark the section being read ---------- */
+  var navLinks = {};
+  menu.querySelectorAll('a[href^="#"]:not(.btn)').forEach(function (a) { navLinks[a.getAttribute("href").slice(1)] = a; });
+  var spy = new IntersectionObserver(function (es) { es.forEach(function (e) {
+    var a = navLinks[e.target.id]; if (!a) return;
+    if (e.isIntersecting) { for (var id in navLinks) navLinks[id].removeAttribute("aria-current"); a.setAttribute("aria-current", "true"); }
+    else a.removeAttribute("aria-current");
+  }); }, { rootMargin: "-45% 0px -50% 0px" });
+  Object.keys(navLinks).forEach(function (id) { var s = d.getElementById(id); if (s) spy.observe(s); });
+
+  /* ---------- reveals: each block fades in once ---------- */
+  if (!motion) return;
+  var rio = new IntersectionObserver(function (es) { es.forEach(function (e) {
+    if (e.isIntersecting) { e.target.classList.add("in"); rio.unobserve(e.target); }
+  }); }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+  d.querySelectorAll(".rv").forEach(function (el) { rio.observe(el); });
+})();
+</script>
+</body>
+</html>
