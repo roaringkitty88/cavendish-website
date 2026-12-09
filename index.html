@@ -13,7 +13,7 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-69.7%20-69%20507%20507%22%20%3E%3Crect%20x%3D%22-69.7%22%20y%3D%22-69%22%20width%3D%22507%22%20height%3D%22507%22%20rx%3D%22110%22%20fill%3D%22%232A4540%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M0.3%20184.5A183.5%20183.5%200%201%200%20367.3%20184.5A183.5%20183.5%200%201%200%200.3%20184.5ZM19.8%20184.5A164%20164%200%201%200%20347.8%20184.5A164%20164%200%201%200%2019.8%20184.5Z%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M174.8%2019.5H192.8V185.5H174.8Z%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M84.3%20175.25H283.3V194.75H84.3Z%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M57.3%20185A27%2027%200%201%200%20111.3%20185A27%2027%200%201%200%2057.3%20185Z%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M256.3%20185A27%2027%200%201%200%20310.3%20185A27%2027%200%201%200%20256.3%20185Z%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M225%20113.7A28%2028%200%201%200%20281%20113.7A28%2028%200%201%200%20225%20113.7ZM231%20113.7A22%2022%200%201%200%20275%20113.7A22%2022%200%201%200%20231%20113.7Z%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M86.5%20258.5A28%2028%200%201%200%20142.5%20258.5A28%2028%200%201%200%2086.5%20258.5ZM92.5%20258.5A22%2022%200%201%200%20136.5%20258.5A22%2022%200%201%200%2092.5%20258.5Z%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet">
 <script>
 /* Scroll reveals only run when the browser supports them and the visitor has not asked for reduced motion. */
 (function(){try{if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.className="motion"}catch(e){}})();
@@ -26,7 +26,6 @@
   --green:#2A4540; --deep:#1C2E2A; --ink:#132320;
   --gold:#B49B72; --gold-soft:#D9C9A8; --logo:#BF9B56;
   --mist:#EEF1EC; --sage:#A9B8B1; --sage-2:#C9D0CB;
-  --wordmark:"Archivo","Arial Narrow",Arial,sans-serif;
   --display:"Helvetica Neue",Helvetica,Arial,sans-serif;
   --body:"Source Serif 4",Georgia,"Times New Roman",serif;
   --pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='96'%3E%3Cpath d='M14 0 L0 8 V48 L14 56 V96 M14 0 L28 8 V48 L14 56' fill='none' stroke='%23B49B72' stroke-opacity='0.09' stroke-width='1'/%3E%3C/svg%3E");
@@ -97,7 +96,7 @@ h3{font-size:1.2rem;line-height:1.3;letter-spacing:-.01em}
 .nav .wrap{display:flex;align-items:center;gap:16px;height:var(--navh);position:relative}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;min-height:44px}
 .brand svg{width:32px;height:32px;color:var(--logo);flex:none}
-.brand span{font-family:var(--wordmark);font-stretch:125%;font-weight:600;letter-spacing:.06em;font-size:1rem;color:var(--mist)}
+.brand svg.wm{width:130px;height:12px;color:var(--mist)}
 .links{display:none}
 .links a:not(.btn){text-decoration:none;color:var(--sage-2);font:500 .95rem var(--display);transition:color .2s ease-out}
 .links a:not(.btn):hover,.links a[aria-current="true"]{color:var(--gold-soft)}
@@ -269,7 +268,7 @@ footer.site{background:var(--ink);border-top:1px solid rgba(180,155,114,.22);col
 footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center;padding-top:32px;padding-bottom:max(36px,env(safe-area-inset-bottom,0px))}
 .lockup{display:flex;align-items:center;gap:14px;text-decoration:none;min-height:44px}
 .lockup svg{width:44px;height:44px;color:var(--logo);flex:none}
-.lockup .wm{font-family:var(--wordmark);font-stretch:125%;font-weight:600;letter-spacing:.06em;font-size:1.15rem;color:var(--mist);display:block;line-height:1.1}
+.lockup svg.wm{width:152px;height:14px;color:var(--mist);display:block}
 .lockup .tl{display:block;font:700 .8rem var(--display);color:var(--logo);margin-top:4px}
 .fmeta{display:flex;flex-direction:column;gap:4px}
 
@@ -292,11 +291,12 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="mark" viewBox="0.3 1 367 367"><g fill="currentColor"><path fill-rule="evenodd" d="M0.3 184.5A183.5 183.5 0 1 0 367.3 184.5A183.5 183.5 0 1 0 0.3 184.5ZM19.8 184.5A164 164 0 1 0 347.8 184.5A164 164 0 1 0 19.8 184.5Z"/><path fill-rule="evenodd" d="M174.8 19.5H192.8V185.5H174.8Z"/><path fill-rule="evenodd" d="M84.3 175.25H283.3V194.75H84.3Z"/><path fill-rule="evenodd" d="M57.3 185A27 27 0 1 0 111.3 185A27 27 0 1 0 57.3 185Z"/><path fill-rule="evenodd" d="M256.3 185A27 27 0 1 0 310.3 185A27 27 0 1 0 256.3 185Z"/><path fill-rule="evenodd" d="M225 113.7A28 28 0 1 0 281 113.7A28 28 0 1 0 225 113.7ZM231 113.7A22 22 0 1 0 275 113.7A22 22 0 1 0 231 113.7Z"/><path fill-rule="evenodd" d="M86.5 258.5A28 28 0 1 0 142.5 258.5A28 28 0 1 0 86.5 258.5ZM92.5 258.5A22 22 0 1 0 136.5 258.5A22 22 0 1 0 92.5 258.5Z"/></g></symbol>
+<symbol id="wordmark" viewBox="420 22.5 1754.5 161.5"><path fill="currentColor" d="M491.5 181.5C473.5 178.7 457.7 172.4 446.8 163.6C432.0 151.7 423.6 132.7 422.4 108.0C420.2 66.4 440.8 37.9 480.6 27.4C489.3 25.1 493.0 24.7 510.8 24.2C539.5 23.6 553.4 26.1 571.9 35.2C590.6 44.5 603.9 63.6 604.0 81.2L604.0 86.0L587.5 86.0C572.2 86.0 571.0 85.9 571.0 84.2C571.0 79.1 567.6 71.5 563.3 66.9C554.0 57.0 539.5 52.6 516.0 52.5C499.2 52.5 489.2 54.7 479.3 60.7C471.8 65.2 468.6 68.2 463.9 75.3C455.4 88.3 454.5 111.8 461.9 127.5C470.3 145.6 494.0 156.4 521.2 154.6C549.3 152.8 566.2 144.3 570.4 129.9C571.3 127.0 572.0 123.8 572.0 122.8C572.0 121.1 573.2 121.0 588.5 121.0L604.9 121.0L604.4 126.2C601.4 156.0 577.2 176.4 538.5 182.0C528.9 183.3 501.3 183.1 491.5 181.5ZM1853.0 182.4C1836.8 180.9 1819.2 175.5 1810.2 169.3C1804.0 165.0 1797.8 156.9 1795.4 149.8C1794.5 147.0 1793.7 141.6 1793.6 137.6L1793.5 130.5L1809.9 130.5L1826.4 130.5L1826.6 135.4C1827.0 141.1 1828.7 144.1 1833.8 147.4C1840.7 152.0 1850.9 154.1 1869.0 154.7C1887.2 155.3 1899.5 154.1 1909.6 150.8C1927.5 144.9 1927.6 130.9 1909.8 124.5C1906.1 123.2 1894.4 120.7 1883.8 119.0C1847.3 113.2 1831.5 109.3 1819.6 103.3C1812.0 99.5 1803.7 91.0 1800.4 83.7C1798.0 78.4 1797.6 76.2 1797.6 68.5C1797.5 60.7 1797.9 58.7 1800.4 53.3C1807.1 38.7 1825.3 28.4 1850.5 25.0C1865.0 23.0 1901.2 24.2 1912.0 26.9C1937.1 33.3 1950.8 46.4 1951.8 64.8L1952.2 72.1L1935.9 71.8L1919.5 71.5L1918.9 67.5C1917.7 60.5 1908.4 55.1 1893.2 52.8C1881.7 51.0 1849.7 53.3 1842.6 56.4C1835.6 59.5 1833.0 62.4 1833.0 67.1C1833.0 75.1 1841.6 78.7 1871.9 83.5C1911.6 89.9 1921.9 92.4 1934.8 98.9C1944.9 104.0 1949.9 108.5 1953.8 115.8C1957.5 122.8 1958.8 130.6 1957.9 140.2C1955.9 159.9 1940.9 173.5 1914.5 179.6C1904.7 181.9 1901.0 182.2 1880.5 182.5C1867.8 182.6 1855.5 182.6 1853.0 182.4ZM672.4 103.8L710.6 26.5L730.3 26.2L750.0 26.0L788.5 103.0C809.7 145.3 827.0 180.2 827.0 180.5C827.0 180.8 818.7 181.0 808.5 181.0L790.0 181.0L782.5 166.0L775.0 151.0L729.2 151.0L683.3 151.0L676.1 166.0L668.9 181.0L651.5 181.0L634.1 181.0L672.4 103.8ZM883.1 104.8C863.1 62.8 846.5 27.9 846.3 27.2C845.9 26.3 850.0 26.0 864.8 26.0L883.8 26.0L905.8 73.8C917.9 100.0 930.2 127.2 933.1 134.2C936.0 141.3 938.9 147.0 939.5 147.0C940.1 147.0 943.3 140.6 946.6 132.8C950.0 124.9 962.3 97.7 974.1 72.2L995.5 26.0L1013.2 26.0C1023.0 26.0 1031.0 26.3 1031.0 26.8C1031.0 27.2 1014.6 61.9 994.5 104.0L958.0 180.5L938.7 180.8L919.4 181.0L883.1 104.8ZM1066.7 180.3C1066.3 180.0 1066.0 145.1 1066.0 102.8L1066.0 26.0L1144.5 26.0L1223.1 26.0L1222.8 40.2L1222.5 54.5L1161.8 54.8L1101.0 55.0L1101.0 71.5L1101.0 88.0L1155.0 88.0L1209.0 88.0L1209.0 102.0L1209.0 116.0L1155.0 116.0L1101.0 116.0L1101.0 134.0L1101.0 152.0L1162.5 152.0L1224.0 152.0L1224.0 166.5L1224.0 181.0L1145.7 181.0C1102.6 181.0 1067.0 180.7 1066.7 180.3ZM1270.0 103.5L1270.0 26.0L1286.2 26.0L1302.5 26.1L1344.0 66.0C1366.8 88.0 1391.0 111.6 1397.8 118.5C1404.5 125.4 1410.2 131.0 1410.4 131.0C1410.6 131.0 1410.5 107.4 1410.2 78.5L1409.7 26.0L1426.4 26.0L1443.0 26.0L1443.0 103.5L1443.0 181.0L1427.5 181.0L1412.1 181.0L1364.3 134.5C1338.0 109.0 1313.7 84.9 1310.2 81.0C1306.7 77.2 1303.6 74.0 1303.2 74.0C1302.8 74.0 1302.6 98.1 1302.8 127.5L1303.1 181.0L1286.6 181.0L1270.0 181.0L1270.0 103.5ZM1496.0 103.5L1496.0 26.0L1542.5 26.0C1594.1 26.0 1602.2 26.6 1618.4 32.1C1631.7 36.5 1639.4 41.2 1648.6 50.4C1657.8 59.6 1662.8 68.2 1666.2 80.9C1668.9 91.1 1669.2 114.2 1666.6 124.5C1660.7 148.7 1643.1 166.8 1618.0 174.8C1601.9 179.9 1587.8 181.0 1537.2 181.0L1496.0 181.0L1496.0 103.5ZM1715.0 103.5L1715.0 26.0L1732.0 26.0L1749.0 26.0L1749.0 103.5L1749.0 181.0L1732.0 181.0L1715.0 181.0L1715.0 103.5ZM2001.7 180.4C2001.3 180.0 2001.0 145.1 2001.0 102.8L2001.0 26.0L2018.5 26.0L2036.0 26.0L2036.0 56.5L2036.0 87.0L2088.2 86.8L2140.5 86.5L2140.8 56.2L2141.0 26.0L2157.5 26.0L2174.0 26.0L2174.0 103.5L2174.0 181.0L2157.5 181.0L2141.0 181.0L2141.0 149.0L2141.0 117.0L2088.5 117.0L2036.0 117.0L2035.8 148.8L2035.5 180.5L2018.9 180.8C2009.8 180.9 2002.1 180.7 2001.7 180.4ZM1600.7 148.7C1620.3 142.1 1630.7 130.3 1633.2 111.6C1636.8 83.2 1623.9 64.0 1596.2 56.9C1589.6 55.2 1585.1 55.0 1559.3 55.0L1530.0 55.0L1530.0 103.6L1530.0 152.2L1561.2 151.8C1592.1 151.4 1592.6 151.4 1600.7 148.7ZM761.0 122.5C761.0 122.3 756.9 113.4 751.9 102.8C746.9 92.2 740.6 78.5 738.0 72.4C731.3 57.0 730.0 54.6 728.8 55.8C728.3 56.3 724.3 64.6 720.1 74.1C715.8 83.7 708.9 98.6 704.7 107.2L697.1 123.0L729.0 123.0C746.6 123.0 761.0 122.8 761.0 122.5Z"/></symbol>
 </svg>
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Cavendish"><svg aria-hidden="true"><use href="#mark"/></svg><span>CAVENDISH</span></a>
+    <a class="brand" href="#top" aria-label="Cavendish"><svg aria-hidden="true"><use href="#mark"/></svg><svg class="wm" aria-hidden="true"><use href="#wordmark"/></svg></a>
     <nav class="links" id="menu" aria-label="Utama" data-ka="nav">
       <a href="#masalah" data-k="nav1">Masalah</a>
       <a href="#tim" data-k="nav3">Tim agen</a>
@@ -637,11 +637,12 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
     <h2 class="h2" data-k="xt">Mulai dari satu sesi diagnosis.</h2>
     <p class="lead" data-k="xl">Ceritakan alur order, gudang, dan penagihan Anda. Kami tunjukkan pekerjaan mana yang bisa diambil alih agen lebih dulu, dan angka apa yang akan kita ukur.</p>
     <div class="ctas">
-      <a class="btn primary" href="mailto:hello@cavendish.co.id"><span data-k="xc">Kirim email ke Cavendish</span> <span class="arr" aria-hidden="true">→</span></a>
-      <a class="btn ghost" id="waLink" href="#kontak" hidden>WhatsApp Cavendish</a>
+      <a class="btn primary" href="https://wa.me/6287782217353?text=Halo%20Cavendish%2C%20saya%20ingin%20menjadwalkan%20sesi%20diagnosis." target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span data-k="xwa">Chat lewat WhatsApp</span></a>
+      <a class="btn ghost" href="mailto:info@cavendish.co.id"><span data-k="xc">Email info@cavendish.co.id</span></a>
     </div>
     <dl class="contact">
-      <div><dt>Email</dt><dd class="mail">hello@cavendish.co.id</dd></div>
+      <div><dt>WhatsApp</dt><dd class="mail">+62 877-8221-7353</dd></div>
+      <div><dt>Email</dt><dd class="mail">info@cavendish.co.id</dd></div>
       <div><dt data-k="xw">Wilayah</dt><dd data-k="xwv">Jakarta, melayani seluruh Indonesia</dd></div>
     </dl>
   </div>
@@ -652,7 +653,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
   <div class="wrap">
     <a class="lockup" href="#top" aria-label="Cavendish">
       <svg aria-hidden="true"><use href="#mark"/></svg>
-      <span><span class="wm">CAVENDISH</span><span class="tl">Agentic Supply Intelligence</span></span>
+      <span><svg class="wm" aria-hidden="true"><use href="#wordmark"/></svg><span class="tl">Agentic Supply Intelligence</span></span>
     </a>
     <div class="fmeta">
       <span data-k="fc">Agentic Supply Intelligence. Dibangun oleh pelaku distribusi.</span>
@@ -769,7 +770,8 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
     xl: "Tell us how your orders, warehouse and collections run. We will show you which work agents can take over first, and which numbers we will measure.",
     xw: "Region",
     xwv: "Jakarta, serving all of Indonesia",
-    xc: "Email Cavendish",
+    xc: "Email info@cavendish.co.id",
+    xwa: "Chat on WhatsApp",
     fc: "Agentic Supply Intelligence. Built by distribution operators.",
     gdpn: "About one in six rupiah of logistics cost is administrative work.",
     st1b: "14.29%",
@@ -861,14 +863,6 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
   setLang(saved);
   d.getElementById("lang-id").addEventListener("click", function () { setLang("id"); });
   d.getElementById("lang-en").addEventListener("click", function () { setLang("en"); });
-
-  /* ---------- WhatsApp Cavendish (Niken): put her number here (digits only, e.g. 62812...) to show the button ---------- */
-  var WA_NUMBER = "";
-  var waLink = d.getElementById("waLink");
-  if (WA_NUMBER) {
-    waLink.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent("Halo Niken, saya mau jadwalin sesi konsultasi");
-    waLink.target = "_blank"; waLink.rel = "noopener"; waLink.hidden = false;
-  }
 
   /* ---------- shift log: a "now" marker walks the day ---------- */
   var items = d.querySelectorAll("#shift li"), cur = 1;
