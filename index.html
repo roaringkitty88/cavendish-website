@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cavendish | Agentic Supply Intelligence</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Cavendish: agentic supply intelligence untuk perusahaan logistik dan distributor FMCG. Dibangun oleh pelaku distribusi.">
+<meta name="description" content="Cavendish adalah perusahaan outsourcing agentik, bukan perusahaan software. Agen AI terlatih mengerjakan pekerjaan admin harian perusahaan logistik, distribusi, dan perdagangan umum.">
 <meta name="theme-color" content="#132320">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Cavendish | Agentic Supply Intelligence">
-<meta property="og:description" content="Cavendish: agentic supply intelligence untuk perusahaan logistik dan distributor FMCG. Dibangun oleh pelaku distribusi.">
+<meta property="og:description" content="Cavendish adalah perusahaan outsourcing agentik, bukan perusahaan software. Agen AI terlatih mengerjakan pekerjaan admin harian perusahaan logistik, distribusi, dan perdagangan umum.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-69.7%20-69%20507%20507%22%20%3E%3Crect%20x%3D%22-69.7%22%20y%3D%22-69%22%20width%3D%22507%22%20height%3D%22507%22%20rx%3D%22110%22%20fill%3D%22%232A4540%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M0.3%20184.5A183.5%20183.5%200%201%200%20367.3%20184.5A183.5%20183.5%200%201%200%200.3%20184.5ZM19.8%20184.5A164%20164%200%201%200%20347.8%20184.5A164%20164%200%201%200%2019.8%20184.5Z%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M174.8%2019.5H192.8V185.5H174.8Z%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M84.3%20175.25H283.3V194.75H84.3Z%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M57.3%20185A27%2027%200%201%200%20111.3%20185A27%2027%200%201%200%2057.3%20185Z%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M256.3%20185A27%2027%200%201%200%20310.3%20185A27%2027%200%201%200%20256.3%20185Z%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M225%20113.7A28%2028%200%201%200%20281%20113.7A28%2028%200%201%200%20225%20113.7ZM231%20113.7A22%2022%200%201%200%20275%20113.7A22%2022%200%201%200%20231%20113.7Z%22/%3E%3Cpath%20fill%3D%22%23BF9B56%22%20fill-rule%3D%22evenodd%22%20d%3D%22M86.5%20258.5A28%2028%200%201%200%20142.5%20258.5A28%2028%200%201%200%2086.5%20258.5ZM92.5%20258.5A22%2022%200%201%200%20136.5%20258.5A22%2022%200%201%200%2092.5%20258.5Z%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -98,7 +98,7 @@ h3{font-size:1.2rem;line-height:1.3;letter-spacing:-.01em}
 .brand svg{width:32px;height:32px;color:var(--logo);flex:none}
 .brand svg.wm{width:130px;height:12px;color:var(--mist)}
 .links{display:none}
-.links a:not(.btn){text-decoration:none;color:var(--sage-2);font:500 .95rem var(--display);transition:color .2s ease-out}
+.links a:not(.btn){text-decoration:none;color:var(--sage-2);font:500 .95rem var(--display);white-space:nowrap;transition:color .2s ease-out}
 .links a:not(.btn):hover,.links a[aria-current="true"]{color:var(--gold-soft)}
 .nav-right{margin-left:auto;display:flex;align-items:center;gap:10px}
 .lang{display:inline-flex;border:1px solid rgba(180,155,114,.38);border-radius:var(--r);overflow:hidden}
@@ -106,7 +106,7 @@ h3{font-size:1.2rem;line-height:1.3;letter-spacing:-.01em}
 .lang button:hover{background:rgba(180,155,114,.14)}
 .lang button[aria-pressed="true"]{background:var(--gold);color:var(--deep)}
 .lang button:focus-visible{outline-offset:-3px}
-.nav .cta{display:none;min-height:44px;padding:10px 16px;font-size:.88rem}
+.nav .cta{display:none;min-height:44px;padding:10px 16px;font-size:.88rem;white-space:nowrap}
 .burger{appearance:none;background:none;border:1px solid rgba(180,155,114,.38);border-radius:var(--r);width:44px;height:44px;display:grid;place-items:center;cursor:pointer;color:var(--mist);transition:border-color .2s ease-out}
 .burger:hover{border-color:var(--gold)}
 .burger svg{width:22px;height:22px}
@@ -116,19 +116,19 @@ h3{font-size:1.2rem;line-height:1.3;letter-spacing:-.01em}
 .links.open a:not(.btn){display:flex;align-items:center;min-height:52px;border-bottom:1px solid rgba(180,155,114,.2);font-size:1.05rem}
 .links.open .btn{margin-top:16px}
 @media (min-width:720px){.nav .cta{display:inline-flex}.links .m-only{display:none}}
-@media (min-width:980px){
+@media (min-width:1100px){
   .burger{display:none}
-  .links,.links.open{display:flex;flex-direction:row;position:static;gap:28px;margin-left:24px;padding:0;background:none;border:0;box-shadow:none}
+  .links,.links.open{display:flex;flex-direction:row;position:static;gap:26px;margin-left:24px;padding:0;background:none;border:0;box-shadow:none}
   .links a:not(.btn),.links.open a:not(.btn){display:inline-flex;align-items:center;min-height:44px;border:0;font-size:.95rem}
   .links a[aria-current="true"]{box-shadow:inset 0 -2px 0 var(--gold)}
 }
 
 /* hero */
 .hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 76% 38%,#2B4A43 0%,var(--deep) 46%,var(--ink) 100%);--fg:var(--mist);--fg-2:#D3D9D4;--fg-3:var(--sage);--accent:var(--gold);--line:rgba(180,155,114,.38);--line-soft:rgba(180,155,114,.2);--focus:var(--gold)}
-.hero .wrap{position:relative;z-index:2;display:grid;gap:48px;padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(56px,8vw,104px)}
+.hero .wrap{position:relative;z-index:2;display:grid;gap:48px;padding-top:clamp(40px,5vw,72px);padding-bottom:clamp(56px,8vw,104px)}
 @media (min-width:1020px){.hero .wrap{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:center;min-height:calc(100svh - var(--navh))}}
-.hero h1{font-size:clamp(2.3rem,4.2vw + 1.3rem,4.25rem);line-height:1.04;max-width:15ch;margin-top:20px}
-.hero h1 .gold{color:var(--gold)}
+.hero h1{font-size:clamp(2.15rem,3.3vw + 1.2rem,3.75rem);line-height:1.06;max-width:17ch;margin-top:20px}
+.hero h1 .gold{color:var(--gold);display:block}
 .hero .lead{margin-top:24px;max-width:50ch}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .facts{list-style:none;padding:0;margin-top:40px;border-top:1px solid var(--line-soft);font:.92rem/1.45 var(--display);color:var(--sage-2);max-width:62ch}
@@ -170,7 +170,7 @@ html[lang="en"] .l-en{display:block!important}
 .ledger .n{font:700 .9rem/1.6 var(--display);color:var(--accent);font-variant-numeric:tabular-nums;padding-top:2px}
 .ledger h3{font-size:1.3rem;margin-bottom:6px}
 
-/* 02 agents (light surface, dark cards) */
+/* 03 agents (light surface, dark cards) */
 .agents{display:grid;gap:16px;margin-top:48px}
 @media (min-width:760px){.agents{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
 .agent{background:var(--deep);color:var(--mist);border-radius:var(--r-lg);padding:28px;display:flex;flex-direction:column;gap:14px;--focus:var(--gold)}
@@ -189,7 +189,7 @@ html[lang="en"] .l-en{display:block!important}
 .chips li{font:600 .92rem var(--display);padding:9px 16px;border:1px solid var(--line);border-radius:999px;color:var(--fg-2);display:flex;align-items:center;gap:9px}
 .chips li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
 
-/* 03 how: three plain steps */
+/* 04 how: arrive trained, then three plain steps */
 .steps{list-style:none;padding:0;margin-top:48px;display:grid;border-top:1px solid var(--line)}
 .step{padding:26px 0;border-bottom:1px solid var(--line-soft);display:grid;gap:10px;align-content:start}
 .step .num{font:700 .9rem/1.6 var(--display);color:var(--accent);font-variant-numeric:tabular-nums}
@@ -197,7 +197,7 @@ html[lang="en"] .l-en{display:block!important}
 .step .muted{font-size:1rem}
 @media (min-width:940px){.steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 48px;border-top:0}.step{border-top:1px solid var(--line);border-bottom:0;padding:24px 0 0}}
 
-/* 04 proof */
+/* 05 proof */
 .cases{margin-top:clamp(56px,7vw,88px);display:grid;gap:20px}
 .cases-head{display:grid;gap:16px;margin-bottom:12px}
 .results{display:grid;gap:36px 40px}
@@ -208,7 +208,7 @@ html[lang="en"] .l-en{display:block!important}
 .case-list{margin-top:18px;padding-left:1.15em;display:grid;gap:10px}
 .case-list li::marker{color:var(--accent)}
 
-/* 05 support */
+/* 06 support */
 .support{display:grid;gap:16px;margin-top:44px}
 @media (min-width:760px){.support{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
 .support > div{border:1px solid var(--line);border-radius:var(--r-lg);padding:28px;background:var(--panel);display:grid;gap:14px;align-content:start}
@@ -216,7 +216,7 @@ html[lang="en"] .l-en{display:block!important}
 .support ul{padding-left:1.15em;color:var(--fg-2);display:grid;gap:8px}
 .support li::marker{color:var(--accent)}
 
-/* 06 data */
+/* 07 data */
 .vault{margin:0;border-top:1px solid var(--line)}
 .vault div{display:grid;gap:4px 24px;padding:20px 0;border-bottom:1px solid var(--line-soft)}
 @media (min-width:560px){.vault div{grid-template-columns:130px minmax(0,1fr);align-items:baseline}}
@@ -225,7 +225,7 @@ html[lang="en"] .l-en{display:block!important}
 .shead > .vault,.shead > .faq{border-top:0}
 .shead > .vault div:first-child{padding-top:0}
 
-/* 07 why */
+/* 02 why Cavendish and 08 our name */
 .name{display:grid;gap:28px;margin-top:8px}
 @media (min-width:760px){.name{grid-template-columns:160px minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:center}}
 .name > svg{width:112px;height:112px;color:var(--logo)}
@@ -241,7 +241,39 @@ html[lang="en"] .l-en{display:block!important}
 .sim .stat{margin-top:28px}
 .sim .source{margin-top:16px}
 
-/* 08 faq */
+/* who we are: a software company next to Cavendish */
+.versus{display:grid;gap:16px;margin-top:44px}
+@media (min-width:760px){.versus{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+.versus > div{border:1px solid var(--line);border-radius:var(--r-lg);padding:28px;display:grid;gap:16px;align-content:start}
+.versus .us{background:var(--panel);border-color:var(--accent)}
+.versus h3{font-size:1.3rem}
+.versus .them h3{color:var(--fg-2)}
+.versus ul{list-style:none;padding:0}
+.versus li{position:relative;padding:13px 0 13px 30px;border-top:1px solid var(--line-soft);color:var(--fg-2);line-height:1.45}
+.versus .us li{color:var(--fg)}
+.versus .them li::before{content:"";position:absolute;left:2px;top:1.45em;width:12px;height:2px;background:var(--fg-3)}
+.versus .us li::before{content:"";position:absolute;left:5px;top:.95em;width:6px;height:12px;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}
+
+/* why Cavendish: six reasons, then the software answers */
+@media (min-width:1080px){.reasons.six{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 32px}}
+.tools .vault{border-top:0}
+.tools .vault div:first-child{padding-top:0}
+@media (min-width:560px){.vault.wide div{grid-template-columns:190px minmax(0,1fr)}}
+
+/* client voices */
+.voices{margin-top:clamp(48px,6vw,72px);display:grid;gap:24px}
+.quotes{display:grid;gap:16px}
+@media (min-width:860px){.quotes{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+.quote{margin:0;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--panel);padding:28px;display:flex;flex-direction:column;gap:24px}
+@media (min-width:1020px){.quote{padding:36px}}
+.quote blockquote{margin:0;position:relative;padding-top:40px}
+.quote blockquote::before{content:"\201C";position:absolute;top:-6px;left:-3px;font:700 4.5rem/1 var(--body);color:var(--accent)}
+.quote blockquote p{font-size:clamp(1.1rem,.5vw + 1rem,1.28rem);line-height:1.55;color:var(--fg);max-width:none}
+.quote figcaption{margin-top:auto;padding-top:16px;border-top:1px solid var(--line-soft);display:flex;flex-direction:column;gap:2px;font:.92rem/1.4 var(--display);color:var(--fg-3)}
+.quote figcaption b{font-size:1.1rem;color:var(--fg)}
+.subhead{display:grid;gap:16px;margin-top:clamp(56px,7vw,88px);padding-top:28px;border-top:1px solid var(--line)}
+
+/* 09 faq */
 .faq{border-top:1px solid var(--line)}
 .faq details{border-bottom:1px solid var(--line-soft)}
 .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:64px;padding:16px 0;font:600 clamp(1.05rem,.6vw + .95rem,1.22rem)/1.35 var(--display);transition:color .2s ease-out}
@@ -298,7 +330,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Cavendish"><svg aria-hidden="true"><use href="#mark"/></svg><svg class="wm" aria-hidden="true"><use href="#wordmark"/></svg></a>
     <nav class="links" id="menu" aria-label="Utama" data-ka="nav">
-      <a href="#masalah" data-k="nav1">Masalah</a>
+      <a href="#kenapa" data-k="navwhy">Kenapa Cavendish</a>
       <a href="#tim" data-k="nav3">Tim agen</a>
       <a href="#cara" data-k="nav4">Cara kerja</a>
       <a href="#bukti" data-k="nav2">Bukti</a>
@@ -322,7 +354,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
 <main id="main">
 <span id="top"></span>
 
-<!-- Hero: the promise on the left, a working day of the agents on the right -->
+<!-- Hero: who we are on the left, a working day of the agents on the right -->
 <section class="hero" id="hero">
   <div class="hero-mark" aria-hidden="true">
     <svg viewBox="-500 -500 1000 1000" fill="none">
@@ -352,16 +384,16 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
   </div>
   <div class="wrap">
     <div class="hero-copy">
-      <p class="eyebrow plain" data-k="desc">Agentic Supply Intelligence, dibangun oleh pelaku distribusi</p>
-      <h1 data-k="h1">Tim agen AI untuk perusahaan <span class="gold">logistik, distribusi, dan perdagangan</span> Anda.</h1>
-      <p class="lead" data-k="hsub">Cavendish menyiapkan agen AI yang mengerjakan input PO, SO dan SPK, rekap pengiriman, penagihan piutang, dan laporan mingguan. Mereka bekerja di kanal kerja mana pun yang sudah Anda pakai, dengan aturan tertulis dan batas wewenang yang Anda tentukan.</p>
+      <p class="eyebrow plain" data-k="desc">Outsourcing agentik, dibangun oleh pelaku distribusi</p>
+      <h1 data-k="h1">Kami bukan perusahaan software. <span class="gold">Kami perusahaan outsourcing agentik.</span></h1>
+      <p class="lead" data-k="hsub">Cavendish memastikan perusahaan Anda mendapat tenaga terbaik untuk pekerjaan sehari-hari, dengan hasil yang lebih baik. Agen AI kami yang sudah terlatih mengerjakan order, invoice, penagihan, dan laporan di software yang sudah Anda pakai, dengan aturan tertulis dan batas wewenang yang Anda tentukan.</p>
       <div class="ctas">
         <a class="btn primary" href="#kontak"><span data-k="cta1">Jadwalkan sesi diagnosis</span> <span class="arr" aria-hidden="true">→</span></a>
         <a class="btn ghost" href="#cara" data-k="cta2">Lihat cara kerjanya</a>
       </div>
       <ul class="facts">
         <li data-k="ps1">Dibangun dan diuji di <strong>Troy Meat Store</strong></li>
-        <li data-k="ps2">Untuk perusahaan logistik dan distributor FMCG</li>
+        <li data-k="ps2">Untuk perusahaan logistik, distributor FMCG, dan perdagangan umum</li>
         <li data-k="ps3">Bekerja di ruang kerja mana pun yang sudah Anda pakai (WhatsApp, Google Sheets, Slack)</li>
       </ul>
     </div>
@@ -378,6 +410,35 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
         <li><time>16:45</time><span class="who">Marketing</span><span data-k="l8">Draf promo minggu depan menunggu persetujuan pemilik</span></li>
       </ol>
       <footer data-k="logf">Setiap komitmen harga, diskon, dan tenor tetap menunggu persetujuan manusia.</footer>
+    </div>
+  </div>
+</section>
+
+<!-- Who we are: outsourcing, not software -->
+<section class="sec on-green pat" id="siapa">
+  <div class="wrap">
+    <header class="shead">
+      <p class="eyebrow plain" data-k="whe">Siapa kami</p>
+      <h2 class="h2" data-k="wht">Perusahaan software menjual aplikasi. Kami mengerjakan pekerjaannya.</h2>
+      <p class="lead" data-k="whl">Outsourcing agentik berarti Anda menyerahkan pekerjaan admin harian kepada agen AI yang kami siapkan, kami latih, dan kami awasi. Anda tidak membeli aplikasi dan tidak menambah karyawan.</p>
+    </header>
+    <div class="versus">
+      <div class="them rv">
+        <h3 data-k="vs_a">Perusahaan software</h3>
+        <ul>
+          <li data-k="vs_a1">Menjual lisensi aplikasi</li>
+          <li data-k="vs_a2">Tim Anda harus belajar sistem baru</li>
+          <li data-k="vs_a3">Pekerjaannya tetap dikerjakan tim Anda</li>
+        </ul>
+      </div>
+      <div class="us rv">
+        <h3>Cavendish</h3>
+        <ul>
+          <li data-k="vs_b1">Menyediakan agen yang mengerjakan pekerjaannya</li>
+          <li data-k="vs_b2">Agen memakai software yang sudah Anda langgani</li>
+          <li data-k="vs_b3">Agen datang terlatih dan kami awasi setiap hari kerja</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -423,11 +484,52 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
   </div>
 </section>
 
-<!-- 02 Agent team: the one light surface on the page -->
+<!-- 02 Why Cavendish: the reasons to outsource the work -->
+<section class="sec on-ink" id="kenapa">
+  <div class="wrap">
+    <header class="shead">
+      <p class="eyebrow"><span class="no">02</span><span data-k="whye">Keunggulan</span></p>
+      <h2 class="h2" data-k="wt">Kenapa Cavendish?</h2>
+      <p class="lead" data-k="wl">Tenaga admin yang lebih murah, lebih efisien, dan selalu siap bekerja.</p>
+    </header>
+    <div class="reasons six" style="margin-top:48px">
+      <div class="reason rv"><span class="pix" data-icon="coin"></span><h3 data-k="r1t">Lebih murah</h3><p class="muted" data-k="r1">Biayanya lebih rendah daripada menambah staf admin untuk pekerjaan yang sama.</p></div>
+      <div class="reason rv"><span class="pix" data-icon="bolt"></span><h3 data-k="r2t">Lebih efisien</h3><p class="muted" data-k="r2">Pekerjaan berulang dikerjakan dengan aturan tertulis yang sama setiap hari, tanpa antre.</p></div>
+      <div class="reason rv"><span class="pix" data-icon="chart"></span><h3 data-k="r3t">Lebih banyak pekerjaan selesai</h3><p class="muted" data-k="r3">Agen menangani banyak percakapan dan dokumen sekaligus, jadi lebih banyak yang selesai dalam sehari.</p></div>
+      <div class="reason rv"><span class="pix" data-icon="clock"></span><h3 data-k="r4t">Tanpa izin ke toilet, tanpa cuti tahunan</h3><p class="muted" data-k="r4">Agen bekerja setiap hari, termasuk di luar jam kantor dan hari libur.</p></div>
+      <div class="reason rv"><span class="pix" data-icon="doc"></span><h3 data-k="r5t">Pekerjaan admin apa pun</h3><p class="muted" data-k="r5">Order, invoice, penagihan, rekap, laporan: serahkan pekerjaan admin mana pun yang ingin Anda lepas.</p></div>
+      <div class="reason rv"><span class="pix" data-icon="grid"></span><h3 data-k="r6t">Software apa pun yang sudah Anda langgani</h3><p class="muted" data-k="r6">Tidak perlu ganti sistem. Agen bekerja di software yang sudah Anda bayar.</p></div>
+    </div>
+    <div class="tools">
+      <div class="stack">
+        <p class="eyebrow plain" data-k="sw_e">Software Anda</p>
+        <h3 class="h3xl" data-k="sw_t">Software apa pun yang Anda pakai, agen kami yang mengerjakan.</h3>
+      </div>
+      <dl class="vault wide">
+        <div class="rv"><dt data-k="sw1k">Software akuntansi?</dt><dd data-k="sw1">Tidak masalah. Kami yang kerjakan.</dd></div>
+        <div class="rv"><dt data-k="sw2k">Software HR?</dt><dd data-k="sw2">Tidak masalah.</dd></div>
+        <div class="rv"><dt data-k="sw3k">Software lainnya?</dt><dd data-k="sw3">Software apa pun yang Anda pakai, agen kami bisa mengerjakannya untuk Anda.</dd></div>
+      </dl>
+    </div>
+    <div class="sim" id="efisiensi">
+      <div class="stack">
+        <h3 class="h3xl" style="max-width:30ch" data-k="g3t">Efisiensi 12 bulan: Cavendish dibanding dua admin</h3>
+        <p class="muted" data-k="g3l">Biaya Cavendish turun setelah masa setup selesai, lalu tetap rendah setiap bulan. Mulai bulan ke-4, biaya kumulatifnya lebih rendah dari gaji dua admin, dan selisihnya terus melebar.</p>
+      </div>
+      <div class="stat">
+        <div><b>49%</b><small data-k="sv1">lebih hemat di tahun pertama dibanding dua admin</small></div>
+        <div><b>69%</b><small data-k="sv3">biaya bulanan lebih rendah mulai bulan ke-4</small></div>
+      </div>
+      <p class="source" data-k="g3s">Simulasi, bukan data aktual klien. Angka menunjukkan perbandingan, bukan harga. Pembanding: gaji dua admin dengan upah minimum, belum termasuk BPJS, THR, dan lembur, sehingga selisih sebenarnya bisa lebih besar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 03 Agent team: the one light surface on the page -->
 <section class="sec on-mist" id="tim">
   <div class="wrap">
     <header class="shead">
-      <p class="eyebrow"><span class="no">02</span><span data-k="nav3">Tim agen</span></p>
+      <p class="eyebrow"><span class="no">03</span><span data-k="nav3">Tim agen</span></p>
       <h2 class="h2" data-k="tt">Satu agen, satu pekerjaan.</h2>
       <p class="lead" data-k="tl">Setiap agen punya tugas tertulis, jadwal rutin, dan daftar hal yang wajib ditanyakan ke manusia. Pekerjaan di luar tugasnya diteruskan ke agen lain, tidak dikerjakan sendiri.</p>
     </header>
@@ -463,24 +565,28 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
         <h3 class="h3xl" data-k="tlt">Tidak ada aplikasi baru untuk dipelajari.</h3>
       </div>
       <div>
-        <p class="lead" data-k="tll">Agen bekerja di WhatsApp, Google Sheets, Slack, dan Drive yang sudah Anda pakai. Alat baru hanya ditambahkan jika ada alasan jelas dan Anda setuju.</p>
+        <p class="lead" data-k="tll">Agen bekerja di WhatsApp, Google Sheets, Slack, Drive, dan software lain yang sudah Anda langgani, termasuk software akuntansi dan HR. Alat baru hanya ditambahkan jika ada alasan jelas dan Anda setuju.</p>
         <ul class="chips" aria-label="Alat yang dipakai agen" data-ka="chips">
-          <li>WhatsApp</li><li>Google Sheets</li><li>Slack</li><li>Google Drive</li><li>WhatsApp Business Platform</li>
+          <li>WhatsApp</li><li>Google Sheets</li><li>Slack</li><li>Google Drive</li><li>WhatsApp Business Platform</li><li data-k="chacc">Software akuntansi</li><li data-k="chhr">Software HR</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 03 How it works -->
+<!-- 04 How it works -->
 <section class="sec on-deep" id="cara">
   <div class="wrap">
     <header class="shead">
-      <p class="eyebrow"><span class="no">03</span><span data-k="nav4">Cara kerja</span></p>
-      <h2 class="h2" data-k="ct">Dua belas minggu dari diagnosis sampai agen bekerja sendiri.</h2>
-      <p class="lead" data-k="cl">Kami mengukur dulu, baru mengubah. Tidak ada agen yang bekerja sendiri sebelum lulus masa bayangan.</p>
+      <p class="eyebrow"><span class="no">04</span><span data-k="nav4">Cara kerja</span></p>
+      <h2 class="h2" data-k="ot">Karyawan baru Anda datang sudah terlatih.</h2>
+      <p class="lead" data-k="ol">Agen kami sudah dilatih di pusat distribusi lokal yang melayani warung dan toko kelontong. Mereka sudah tahu apa yang harus dikerjakan, dan kerangka kerjanya sudah kami siapkan. Anda tidak perlu melatih agen dari nol, jadi onboarding berjalan mulus.</p>
     </header>
-    <ol class="steps">
+    <div class="subhead">
+      <h3 class="h3xl" style="max-width:28ch" data-k="ct">Dua belas minggu dari diagnosis sampai agen bekerja sendiri.</h3>
+      <p class="lead" data-k="cl">Kami mengukur dulu, baru mengubah. Tidak ada agen yang bekerja sendiri sebelum lulus masa bayangan.</p>
+    </div>
+    <ol class="steps" style="margin-top:32px">
       <li class="step rv"><span class="num">01</span><h3 data-k="s1t">Diagnosis</h3><p class="muted" data-k="s1d">Kami belajar alur sales, gudang, dan penagihan Anda langsung dengan tim, lalu mencatat angka awal.</p></li>
       <li class="step rv"><span class="num">02</span><h3 data-k="st2">Aturan dan integrasi</h3><p class="muted" data-k="sd2">Aturan, format, kontak, dan playbook ditulis. Yang tadinya lisan menjadi tertulis. Agen lalu tersambung ke WhatsApp, Google Sheets, dan Slack, dan diuji dengan kasus nyata.</p></li>
       <li class="step rv"><span class="num">03</span><h3 data-k="st3">Masa bayangan dan go-live</h3><p class="muted" data-k="sd3">Agen bekerja di samping staf dan setiap hasilnya dicek. Setelah lulus, agen bekerja sendiri. Tim Anda dilatih dan setiap agen punya panduan tertulis.</p></li>
@@ -488,14 +594,28 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
   </div>
 </section>
 
-<!-- 04 Proof -->
+<!-- 05 Proof -->
 <section class="sec on-green pat" id="bukti">
   <div class="wrap">
     <header class="shead">
-      <p class="eyebrow"><span class="no">04</span><span data-k="nav2">Bukti</span></p>
+      <p class="eyebrow"><span class="no">05</span><span data-k="nav2">Bukti</span></p>
       <h2 class="h2" data-k="mt">Dibuat oleh pelaku industri, bukan konsultan IT.</h2>
       <p class="lead" data-k="ml">Kami menjalankan Troy Meat Store, distributor daging sapi untuk hotel, restoran, dan kafe di Jabodetabek. Tim agen Cavendish lahir di sana: menggantikan pekerjaan admin penjualan, penagihan, dan analis bisnis kami sendiri. Kami paham hambatannya karena kami mengalaminya setiap hari.</p>
     </header>
+    <div class="voices" id="testimoni">
+      <h3 class="h3xl" data-k="tm_t">Kata klien kami</h3>
+      <div class="quotes">
+        <figure class="quote rv">
+          <blockquote><p data-k="tm1">Cavendish mempercepat kinerja tim sales dan accounting kami. Pekerjaan yang biasa dilakukan 3&#8209;4&nbsp;orang sekarang cukup ditangani 1 orang. Kesalahan administrasi juga berkurang 90%, dan penagihan ke customer jadi lebih cepat.</p></blockquote>
+          <figcaption><b>MJP</b><span data-k="tm_c">Klien Cavendish</span></figcaption>
+        </figure>
+        <figure class="quote rv">
+          <blockquote><p data-k="tm2">Setelah ada Cavendish, saya tidak perlu lagi menambah tim sales. Kerja tim sales jadi lebih maksimal dan jauh lebih efisien karena semua leads sudah difilter oleh Cavendish.</p></blockquote>
+          <figcaption><b>MKN</b><span data-k="tm_c">Klien Cavendish</span></figcaption>
+        </figure>
+      </div>
+      <p class="source" data-k="tm_s">Sumber: keterangan klien, 2026. Angka adalah keterangan klien, bukan hasil audit.</p>
+    </div>
     <div class="cases" id="kasus">
       <div class="cases-head">
         <h3 class="h3xl" style="max-width:28ch" data-k="cs_t">Tiga hasil dari distributor yang kami jalankan sendiri</h3>
@@ -526,11 +646,11 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
   </div>
 </section>
 
-<!-- 05 Support -->
+<!-- 06 Support -->
 <section class="sec on-deep pat" id="dukungan">
   <div class="wrap">
     <header class="shead">
-      <p class="eyebrow"><span class="no">05</span><span data-k="spe">Dukungan</span></p>
+      <p class="eyebrow"><span class="no">06</span><span data-k="spe">Dukungan</span></p>
       <h2 class="h2" data-k="bt">Tidak punya tim IT? Kami yang jaga.</h2>
     </header>
     <div class="support">
@@ -554,12 +674,12 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
   </div>
 </section>
 
-<!-- 06 Data -->
+<!-- 07 Data -->
 <section class="sec on-ink" id="data">
   <div class="wrap">
     <div class="split shead">
       <div class="stack">
-        <p class="eyebrow"><span class="no">06</span><span data-k="dve">Data</span></p>
+        <p class="eyebrow"><span class="no">07</span><span data-k="dve">Data</span></p>
         <h2 class="h2" data-k="dvt">Data Anda tetap di akun perusahaan Anda.</h2>
         <p class="lead" data-k="dvl">Agen hanya bekerja dengan akses yang Anda berikan, dan setiap komitmen penting menunggu persetujuan orang yang Anda tunjuk.</p>
       </div>
@@ -573,16 +693,16 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
   </div>
 </section>
 
-<!-- 07 Why Cavendish -->
+<!-- 08 Our name -->
 <section class="sec on-green pat" id="nama">
   <div class="wrap">
     <header class="shead">
-      <p class="eyebrow"><span class="no">07</span><span data-k="nme">Nama kami</span></p>
+      <p class="eyebrow"><span class="no">08</span><span data-k="nme">Nama kami</span></p>
     </header>
     <div class="name">
       <svg aria-hidden="true"><use href="#mark"/></svg>
       <div class="stack">
-        <h2 class="h2" data-k="nt">Kenapa Cavendish?</h2>
+        <h2 class="h2" data-k="nt">Kenapa namanya Cavendish?</h2>
         <p class="lead" data-k="nl">Pada 1798, Henry Cavendish menimbang Bumi dengan seutas benang, dua pasang bola timah, dan kesabaran. Timbangan torsinya menjadi logo kami. Cara kerjanya sama: kami mengukur operasi Anda dengan teliti sebelum mengubah apa pun.</p>
       </div>
     </div>
@@ -592,30 +712,20 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
       <div class="reason rv"><span class="pix" data-icon="eye"></span><h3 data-k="wy3t">Manusia tetap memutuskan</h3><p class="muted" data-k="wy3">Setiap komitmen harga, diskon, dan tenor tetap menunggu persetujuan manusia.</p></div>
       <div class="reason rv"><span class="pix" data-icon="lock"></span><h3 data-k="wy4t">Tanpa tim IT sendiri</h3><p class="muted" data-k="wy4">Kami cek semua agen setiap hari kerja dan menangani gangguan hari itu juga.</p></div>
     </div>
-    <div class="sim" id="efisiensi">
-      <div class="stack">
-        <h3 class="h3xl" style="max-width:30ch" data-k="g3t">Efisiensi 12 bulan: Cavendish dibanding dua admin</h3>
-        <p class="muted" data-k="g3l">Biaya Cavendish turun setelah masa setup selesai, lalu tetap rendah setiap bulan. Mulai bulan ke-4, biaya kumulatifnya lebih rendah dari gaji dua admin, dan selisihnya terus melebar.</p>
-      </div>
-      <div class="stat">
-        <div><b>49%</b><small data-k="sv1">lebih hemat di tahun pertama dibanding dua admin</small></div>
-        <div><b>69%</b><small data-k="sv3">biaya bulanan lebih rendah mulai bulan ke-4</small></div>
-      </div>
-      <p class="source" data-k="g3s">Simulasi, bukan data aktual klien. Angka menunjukkan perbandingan, bukan harga. Pembanding: gaji dua admin dengan upah minimum, belum termasuk BPJS, THR, dan lembur, sehingga selisih sebenarnya bisa lebih besar.</p>
-    </div>
   </div>
 </section>
 
-<!-- 08 FAQ -->
+<!-- 09 FAQ -->
 <section class="sec on-deep" id="faq">
   <div class="wrap">
     <div class="split shead">
       <div class="stack">
-        <p class="eyebrow"><span class="no">08</span><span>FAQ</span></p>
+        <p class="eyebrow"><span class="no">09</span><span>FAQ</span></p>
         <h2 class="h2" data-k="ft">Pertanyaan yang biasa diajukan pemilik</h2>
       </div>
       <div class="faq">
-        <details open><summary data-k="q1">Apakah kami harus ganti software?</summary><p data-k="a1q">Tidak. Agen bekerja di WhatsApp, Google Sheets, Slack, dan Drive yang sudah Anda pakai. Alat baru hanya ditambahkan jika ada alasan jelas dan Anda setuju.</p></details>
+        <details open><summary data-k="q0">Apakah Cavendish perusahaan software?</summary><p data-k="a0q">Bukan. Kami perusahaan outsourcing agentik. Kami menyediakan agen AI yang mengerjakan pekerjaan admin Anda, dan kami mengawasinya setiap hari kerja. Anda tidak membeli aplikasi dan tidak perlu mempelajari sistem baru.</p></details>
+        <details><summary data-k="q1">Apakah kami harus ganti software?</summary><p data-k="a1q">Tidak. Agen bekerja di software yang sudah Anda langgani: WhatsApp, Google Sheets, Slack, Drive, software akuntansi, software HR, dan lainnya. Alat baru hanya ditambahkan jika ada alasan jelas dan Anda setuju.</p></details>
         <details><summary data-k="q2">Bagaimana jika agen salah?</summary><p data-k="a2q">Agen tidak pernah berkomitmen soal harga, diskon, tenor, atau kata-kata tagihan yang lebih tegas tanpa persetujuan orang yang Anda tunjuk. Sebelum go-live, agen menjalani masa bayangan: bekerja di samping staf, dan setiap hasilnya dicek.</p></details>
         <details><summary data-k="q3">Di mana data kami disimpan?</summary><p data-k="a3q">Di akun milik perusahaan Anda. Kata sandi tidak pernah ditulis di basis pengetahuan agen, dan akses kami dicabut saat kontrak selesai.</p></details>
         <details><summary data-k="q5">Berapa lama sampai terasa hasilnya?</summary><p data-k="a5q">Dua belas minggu sampai agen bekerja sendiri. Angka awal dicatat saat diagnosis, jadi perubahan bisa dibuktikan, bukan dikira-kira.</p></details>
@@ -656,7 +766,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
       <span><svg class="wm" aria-hidden="true"><use href="#wordmark"/></svg><span class="tl">Agentic Supply Intelligence</span></span>
     </a>
     <div class="fmeta">
-      <span data-k="fc">Agentic Supply Intelligence. Dibangun oleh pelaku distribusi.</span>
+      <span data-k="fc">Perusahaan outsourcing agentik. Dibangun oleh pelaku distribusi.</span>
       <span>Cavendish, cavendish.co.id</span>
     </div>
   </div>
@@ -693,9 +803,9 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
     nav3: "Agent team",
     nav4: "How it works",
     navcta: "Book a diagnosis",
-    desc: "Agentic Supply Intelligence, built by distribution operators",
-    h1: 'Back Office AI agents for your <span class="gold">logistics, distribution and general tradings</span>.',
-    hsub: "Cavendish sets up AI agents that handle PO entry, sales and work orders, delivery recaps, receivables follow-up and weekly reports. They work inside any workspace channels that you already use, with written rules and approval limits that you set.",
+    desc: "Agentic outsourcing, built by distribution operators",
+    h1: 'We\'re not a software company. <span class="gold">We\'re an agentic outsourcing company.</span>',
+    hsub: "Cavendish makes sure your company gets the best resource for its day-to-day work, with better results. Our trained AI agents handle orders, invoices, collections and reports inside the software you already use, with written rules and approval limits that you set.",
     cta1: "Book a diagnosis session",
     cta2: "See how it works",
     logt: "Today's shift log",
@@ -755,11 +865,11 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
     b2a: "Start with one diagnosis session: we map the work that takes the most time",
     b2b: "Change an agent's rules or schedule with a chat message",
     b2c: "Your data stays in your company's own WhatsApp, Drive and Slack accounts",
-    nt: "Why Cavendish?",
+    nt: "Why the name Cavendish?",
     nl: "In 1798, Henry Cavendish weighed the Earth with a thread, two pairs of lead spheres and patience. His torsion balance is our logo. We work the same way: we measure your operation carefully before we change anything.",
     ft: "Questions owners usually ask",
     q1: "Do we have to change our software?",
-    a1q: "No. Agents work in the WhatsApp, Google Sheets, Slack and Drive you already use. New tools are added only with a clear reason and your approval.",
+    a1q: "No. Agents work in the software you already subscribe to: WhatsApp, Google Sheets, Slack, Drive, accounting software, HR software and more. New tools are added only with a clear reason and your approval.",
     q2: "What if an agent makes a mistake?",
     a2q: "Agents never commit to prices, discounts, payment terms or firmer collection wording without approval from the person you name. Before go-live, every agent runs a shadow period, working beside your staff with every output checked.",
     q3: "Where is our data kept?",
@@ -772,7 +882,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
     xwv: "Jakarta, serving all of Indonesia",
     xc: "Email info@cavendish.co.id",
     xwa: "Chat on WhatsApp",
-    fc: "Agentic Supply Intelligence. Built by distribution operators.",
+    fc: "An agentic outsourcing company. Built by distribution operators.",
     gdpn: "About one in six rupiah of logistics cost is administrative work.",
     st1b: "14.29%",
     st2b: "2.30%",
@@ -782,12 +892,12 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
     sv3: "lower monthly cost from month 4",
     g3s: "Simulation, not actual client data. The figures show a comparison, not prices. Comparison: the pay of two admins at minimum wage, excluding BPJS, THR and overtime, so the real gap may be larger.",
     ps1: "Built and tested at <strong>Troy Meat Store</strong>",
-    ps2: "For logistics companies and FMCG distributors",
+    ps2: "For logistics companies, FMCG distributors and general trading companies",
     ps3: "Works in any workspace that you already use (WhatsApp, Google Sheets, Slack)",
     agl: "Agent",
     tle: "Tools",
     tlt: "No new app to learn.",
-    tll: "The agents work in the WhatsApp, Google Sheets, Slack and Drive you already use. A new tool is added only when there is a clear reason and you agree.",
+    tll: "The agents work in WhatsApp, Google Sheets, Slack, Drive and any other software you already subscribe to, including accounting and HR software. A new tool is added only when there is a clear reason and you agree.",
     spe: "Support",
     dve: "Data",
     dvt: "Your data stays in your company's accounts.",
@@ -810,6 +920,52 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
     wy4t: "No IT team of your own needed",
     wy4: "We check every agent each working day and fix problems the same day.",
     cle: "Start here",
+    /* added with the 10 Dec 2026 repositioning: outsourcing, not software */
+    navwhy: "Why Cavendish",
+    whe: "Who we are",
+    wht: "A software company sells you an app. We do the work.",
+    whl: "Agentic outsourcing means you hand your day-to-day admin work to AI agents that we set up, train and supervise. You don't buy an application and you don't add headcount.",
+    vs_a: "A software company",
+    vs_a1: "Sells you an application licence",
+    vs_a2: "Your team has to learn a new system",
+    vs_a3: "Your team still does the work",
+    vs_b1: "Provides agents that do the work",
+    vs_b2: "Agents use the software you already subscribe to",
+    vs_b3: "Agents arrive trained, and we supervise them every working day",
+    whye: "Advantages",
+    wt: "Why Cavendish?",
+    wl: "An admin workforce that costs less, gets more done and is always ready to work.",
+    r1t: "It's cheaper",
+    r1: "It costs less than adding admin staff for the same work.",
+    r2t: "It's more efficient",
+    r2: "Repetitive work follows the same written rules every day, with no queue.",
+    r3t: "More work gets done",
+    r3: "Agents handle many conversations and documents at once, so more gets finished in a day.",
+    r4t: "No toilet breaks, no annual leave",
+    r4: "Agents work every day, including outside office hours and on public holidays.",
+    r5t: "Any admin job you want",
+    r5: "Orders, invoices, collections, recaps, reports: hand over whichever admin jobs you want off your desk.",
+    r6t: "Any software you already subscribe to",
+    r6: "No need to change systems. Agents work in the software you already pay for.",
+    sw_e: "Your software",
+    sw_t: "Whatever software you use, our agents do the work in it.",
+    sw1k: "Accounting software?",
+    sw1: "No problem. We've got your back.",
+    sw2k: "HR software?",
+    sw2: "No problem.",
+    sw3k: "Anything else?",
+    sw3: "Any software you use, our agents can do the work in it for you.",
+    chacc: "Accounting software",
+    chhr: "HR software",
+    ot: "Your new employees arrive already trained.",
+    ol: "Our agents have already been trained at a local distribution centre that serves mom-and-pop shops. They already know what to do, and we bring the framework. You don't have to train your agents again, so onboarding is seamless.",
+    tm_t: "What our clients say",
+    tm1: "Cavendish has sped up our sales and accounting teams. Work that used to take 3 to 4 people is now handled by just 1. Administrative errors are also down 90%, and collecting from customers is faster.",
+    tm2: "Since Cavendish came in, I no longer need to add to the sales team. The team gets more out of its day and works far more efficiently, because every lead is already filtered by Cavendish.",
+    tm_c: "Cavendish client",
+    tm_s: "Source: client statements, 2026, translated from Indonesian. Figures are the clients' own statements, not audited results.",
+    q0: "Is Cavendish a software company?",
+    a0q: "No. We're an agentic outsourcing company. We provide AI agents that do your admin work, and we supervise them every working day. You don't buy an application and you don't have to learn a new system.",
     /* added with the 2 Dec 2026 redesign */
     skip: "Skip to content",
     st2: "Rules and integration",
@@ -821,9 +977,9 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
   /* text that lives in attributes rather than in elements */
   var ATTR = {
     id: { nav: "Utama", log: "Ilustrasi satu hari kerja tim agen", chips: "Alat yang dipakai agen", menuOpen: "Buka menu", menuClose: "Tutup menu",
-          desc: "Cavendish: agentic supply intelligence untuk perusahaan logistik dan distributor FMCG. Dibangun oleh pelaku distribusi." },
+          desc: "Cavendish adalah perusahaan outsourcing agentik, bukan perusahaan software. Agen AI terlatih mengerjakan pekerjaan admin harian perusahaan logistik, distribusi, dan perdagangan umum." },
     en: { nav: "Main", log: "Illustration of one working day of the agent team", chips: "Tools the agents work in", menuOpen: "Open menu", menuClose: "Close menu",
-          desc: "Cavendish: agentic supply intelligence for logistics companies and FMCG distributors. Built by distribution operators." }
+          desc: "Cavendish is an agentic outsourcing company, not a software company. Trained AI agents do the day-to-day admin work of logistics, distribution and general trading companies." }
   };
 
   var ID = {};
@@ -880,7 +1036,11 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
     chart: ["0000011","0000011","0011011","0011011","1111011","1111011","1111111"],
     search:["0111000","1000100","1000100","1000100","0111100","0000110","0000011"],
     eye:   ["0000000","0011100","0100010","1001001","0100010","0011100","0000000"],
-    lock:  ["0011100","0100010","0100010","1111111","1110111","1110111","1111111"]
+    lock:  ["0011100","0100010","0100010","1111111","1110111","1110111","1111111"],
+    bolt:  ["0000110","0001100","0011000","0111110","0001100","0011000","0110000"],
+    clock: ["0011100","0100010","1001001","1001101","1000001","0100010","0011100"],
+    doc:   ["1111110","1000010","1011010","1000010","1011010","1000010","1111110"],
+    grid:  ["1110111","1110111","1110111","0000000","1110111","1110111","1110111"]
   };
   d.querySelectorAll("[data-icon]").forEach(function (el) {
     var rows = ICONS[el.getAttribute("data-icon")]; if (!rows) return;
