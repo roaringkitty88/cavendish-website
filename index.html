@@ -260,6 +260,43 @@ html[lang="en"] .l-en{display:block!important}
 .tools .vault div:first-child{padding-top:0}
 @media (min-width:560px){.vault.wide div{grid-template-columns:190px minmax(0,1fr)}}
 
+/* impact graphic: client statements drawn as a small chart */
+.sec > .wrap > .shead.split{gap:40px}
+@media (min-width:940px){.sec > .wrap > .shead.split{gap:64px;align-items:end}}
+.impact{margin:0;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--panel);padding:24px;display:grid;gap:20px;font-family:var(--display)}
+@media (min-width:1020px){.impact{padding:28px 32px}}
+.imp-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px 16px;flex-wrap:wrap}
+.imp-head b{font-size:1.1rem;color:var(--fg)}
+.imp-head span{font-size:.8rem;color:var(--fg-3)}
+.imp-block{display:grid;gap:12px;padding-top:18px;border-top:1px solid var(--line-soft)}
+.imp-q{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;font:600 .95rem/1.4 var(--display);color:var(--fg);max-width:none}
+.imp-q i,.imp-ticks i{flex:none;font:700 .72rem/1 var(--display);font-style:normal;letter-spacing:.08em;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:5px 9px}
+.imp-row{display:grid;grid-template-columns:minmax(0,7.6rem) minmax(0,1fr) auto;align-items:center;gap:12px;font-size:.86rem;line-height:1.3;color:var(--fg-3)}
+.imp-row.now{color:var(--fg)}
+@media (max-width:559px){.imp-row{grid-template-columns:minmax(0,1fr) auto;gap:6px 12px}.imp-row > :first-child{grid-column:1/-1}}
+.imp-v{min-width:5.4rem;text-align:right;font:700 .95rem/1.1 var(--display);color:var(--fg-3)}
+.imp-row.now .imp-v{font-size:1.3rem;color:var(--accent)}
+.track{display:block;height:14px;border-radius:3px;background:rgba(238,241,236,.08);overflow:hidden}
+.fill{display:block;height:100%;width:var(--w);border-radius:3px;background:var(--sage);transform-origin:left center}
+.imp-row.now .fill{background:var(--accent)}
+.ppl{display:flex;gap:7px;min-height:28px}
+.ppl svg{flex:none;width:22px;height:28px;fill:var(--sage)}
+.ppl svg.maybe{fill:none;stroke:var(--sage);stroke-width:1.4;stroke-dasharray:3 2.6}
+.imp-row.now .ppl svg{fill:var(--accent)}
+.imp-ticks{list-style:none;margin:0;padding:18px 0 0;border-top:1px solid var(--line-soft);display:grid;gap:12px}
+.imp-ticks li{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:start;font-size:.95rem;line-height:1.4;color:var(--fg)}
+.imp-ticks svg{width:22px;height:22px;fill:none;stroke:var(--accent);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.impact .source{max-width:none}
+.motion .impact .fill{transform:scaleX(0);transition:transform 1s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.motion .impact.play .fill{transform:none}
+.motion .impact .ppl svg{opacity:0;transform:translateY(8px) scale(.8);transition:opacity .35s ease-out,transform .35s ease-out;transition-delay:calc(var(--d,0s) + var(--i,0) * .1s)}
+.motion .impact.play .ppl svg{opacity:1;transform:none}
+.motion .impact .imp-ticks path{stroke-dasharray:24;stroke-dashoffset:24;transition:stroke-dashoffset .5s ease-out var(--d,0s)}
+.motion .impact.play .imp-ticks path{stroke-dashoffset:0}
+.motion .impact .imp-row.now .imp-v{opacity:0;transition:opacity .4s ease-out var(--d,0s)}
+.motion .impact.play .imp-row.now .imp-v{opacity:1}
+.motion .impact:not(.play) *{transition-duration:0s!important;transition-delay:0s!important}
+
 /* client voices */
 .voices{margin-top:clamp(48px,6vw,72px);display:grid;gap:24px}
 .quotes{display:grid;gap:16px}
@@ -599,10 +636,30 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
 <!-- 05 Proof -->
 <section class="sec on-green pat" id="bukti">
   <div class="wrap">
-    <header class="shead">
-      <p class="eyebrow"><span class="no">05</span><span data-k="nav2">Bukti</span></p>
-      <h2 class="h2" data-k="mt">Dibuat oleh pelaku industri, bukan konsultan IT.</h2>
-      <p class="lead" data-k="ml">Kami menjalankan Troy Meat Store, distributor daging sapi untuk hotel, restoran, dan kafe di Jabodetabek. Tim agen Cavendish lahir di sana: menggantikan pekerjaan admin penjualan, penagihan, dan analis bisnis kami sendiri. Kami paham hambatannya karena kami mengalaminya setiap hari.</p>
+    <header class="shead split">
+      <div class="stack">
+        <p class="eyebrow"><span class="no">05</span><span data-k="nav2">Bukti</span></p>
+        <h2 class="h2" data-k="mt">Dibuat oleh pelaku industri, bukan konsultan IT.</h2>
+        <p class="lead" data-k="ml">Kami menjalankan Troy Meat Store, distributor daging sapi untuk hotel, restoran, dan kafe di Jabodetabek. Tim agen Cavendish lahir di sana: menggantikan pekerjaan admin penjualan, penagihan, dan analis bisnis kami sendiri. Kami paham hambatannya karena kami mengalaminya setiap hari.</p>
+      </div>
+      <figure class="impact rv" id="dampak" aria-labelledby="imp_t">
+        <figcaption class="imp-head"><b id="imp_t" data-k="imp_t">Dampak di klien kami</b><span data-k="imp_n">Keterangan klien, 2026</span></figcaption>
+        <div class="imp-block">
+          <p class="imp-q"><span data-k="imp1">Orang untuk pekerjaan sales dan accounting yang sama</span><i>MJP</i></p>
+          <div class="imp-row"><span data-k="imp_b">Sebelum</span><span class="ppl" aria-hidden="true" style="--d:.2s"><svg viewBox="0 0 22 28" style="--i:0"><circle cx="11" cy="6" r="5"/><path d="M2 27.3v-5a9 9 0 0 1 18 0v5z"/></svg><svg viewBox="0 0 22 28" style="--i:1"><circle cx="11" cy="6" r="5"/><path d="M2 27.3v-5a9 9 0 0 1 18 0v5z"/></svg><svg viewBox="0 0 22 28" style="--i:2"><circle cx="11" cy="6" r="5"/><path d="M2 27.3v-5a9 9 0 0 1 18 0v5z"/></svg><svg viewBox="0 0 22 28" style="--i:3" class="maybe"><circle cx="11" cy="6" r="5"/><path d="M2 27.3v-5a9 9 0 0 1 18 0v5z"/></svg></span><b class="imp-v" data-k="imp1b">3&#8209;4 orang</b></div>
+          <div class="imp-row now"><span data-k="imp_a">Dengan Cavendish</span><span class="ppl" aria-hidden="true" style="--d:.9s"><svg viewBox="0 0 22 28" style="--i:0"><circle cx="11" cy="6" r="5"/><path d="M2 27.3v-5a9 9 0 0 1 18 0v5z"/></svg></span><b class="imp-v" style="--d:1s" data-k="imp1a">1 orang</b></div>
+        </div>
+        <div class="imp-block">
+          <p class="imp-q"><span data-k="imp2">Kesalahan administrasi</span><i>MJP</i></p>
+          <div class="imp-row"><span data-k="imp_b">Sebelum</span><span class="track" aria-hidden="true"><span class="fill" style="--w:100%;--d:1.3s"></span></span><b class="imp-v" data-k="imp2b">Acuan</b></div>
+          <div class="imp-row now"><span data-k="imp_a">Dengan Cavendish</span><span class="track" aria-hidden="true"><span class="fill" style="--w:10%;--d:2s"></span></span><b class="imp-v" style="--d:2s">&minus;<span data-count="90">90</span>%</b></div>
+        </div>
+        <ul class="imp-ticks">
+          <li><svg viewBox="0 0 22 22" aria-hidden="true" style="--d:2.6s"><path d="M4 11.5l4.6 4.6L18 6.5"/></svg><span data-k="imp3">Penagihan ke customer lebih cepat</span><i>MJP</i></li>
+          <li><svg viewBox="0 0 22 22" aria-hidden="true" style="--d:2.9s"><path d="M4 11.5l4.6 4.6L18 6.5"/></svg><span data-k="imp4">Tidak perlu menambah tim sales: semua leads sudah difilter</span><i>MKN</i></li>
+        </ul>
+        <p class="source" data-k="imp_s">Sumber: keterangan klien, 2026, bukan hasil audit. Batang kesalahan administrasi menggambarkan angka 90% dari klien, bukan hasil pengukuran.</p>
+      </figure>
     </header>
     <div class="voices" id="testimoni">
       <h3 class="h3xl" data-k="tm_t">Kata klien kami</h3>
@@ -967,6 +1024,18 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
     chhr: "HR software",
     ot: "Your new employees arrive already trained.",
     ol: "Our agents have already been trained at a local distribution centre that serves mom-and-pop shops. They already know what to do, and we bring the framework. You don't have to train your agents again, so onboarding is seamless.",
+    imp_t: "Impact at our clients",
+    imp_n: "Client statements, 2026",
+    imp_b: "Before",
+    imp_a: "With Cavendish",
+    imp1: "People needed for the same sales and accounting work",
+    imp1b: "3 to 4 people",
+    imp1a: "1 person",
+    imp2: "Administrative errors",
+    imp2b: "Baseline",
+    imp3: "Collecting from customers is faster",
+    imp4: "No need to add to the sales team: every lead is already filtered",
+    imp_s: "Source: client statements, 2026, not audited results. The administrative-errors bars illustrate the client's 90% figure; they are not a measurement.",
     tm_t: "What our clients say",
     tm1: "Cavendish has sped up our sales and accounting teams. Work that used to take 3 to 4 people is now handled by just 1. Administrative errors are also down 90%, and collecting from customers is faster.",
     tm2: "Since Cavendish came in, I no longer need to add to the sales team. The team gets more out of its day and works far more efficiently, because every lead is already filtered by Cavendish.",
@@ -1079,6 +1148,25 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
     if (e.isIntersecting) { e.target.classList.add("in"); rio.unobserve(e.target); }
   }); }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
   d.querySelectorAll(".rv").forEach(function (el) { rio.observe(el); });
+
+  /* ---------- impact graphic: plays each time it scrolls into view ---------- */
+  var imp = d.getElementById("dampak");
+  if (imp) {
+    var counts = imp.querySelectorAll("[data-count]"), raf = 0, timer = 0;
+    var setCounts = function (t) { counts.forEach(function (c) { c.textContent = Math.round(+c.getAttribute("data-count") * t); }); };
+    var pio = new IntersectionObserver(function (es) { es.forEach(function (e) {
+      if (e.intersectionRatio >= 0.35 && !imp.classList.contains("play")) {
+        imp.classList.add("play"); setCounts(0);
+        timer = setTimeout(function () {
+          var t0 = performance.now();
+          (function step(now) { var t = Math.min(1, (now - t0) / 900); setCounts(1 - Math.pow(1 - t, 3)); if (t < 1) raf = requestAnimationFrame(step); })(t0);
+        }, 2000);
+      } else if (e.intersectionRatio === 0) {
+        clearTimeout(timer); cancelAnimationFrame(raf); imp.classList.remove("play"); setCounts(1);
+      }
+    }); }, { threshold: [0, 0.35] });
+    pio.observe(imp);
+  }
 })();
 </script>
 </body>
