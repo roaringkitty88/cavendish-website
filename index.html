@@ -269,7 +269,11 @@ html[lang="en"] .l-en{display:block!important}
 .quote blockquote{margin:0;position:relative;padding-top:40px}
 .quote blockquote::before{content:"\201C";position:absolute;top:-6px;left:-3px;font:700 4.5rem/1 var(--body);color:var(--accent)}
 .quote blockquote p{font-size:clamp(1.1rem,.5vw + 1rem,1.28rem);line-height:1.55;color:var(--fg);max-width:none}
-.quote figcaption{margin-top:auto;padding-top:16px;border-top:1px solid var(--line-soft);display:flex;flex-direction:column;gap:2px;font:.92rem/1.4 var(--display);color:var(--fg-3)}
+.quote figcaption{margin-top:auto;padding-top:20px;border-top:1px solid var(--line-soft);display:flex;flex-direction:column;gap:14px;font:.92rem/1.4 var(--display);color:var(--fg-3)}
+.client{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.client > div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.clogo{display:block;box-sizing:border-box;height:76px;width:auto;max-width:100%;object-fit:contain;background:#fff;border-radius:var(--r);padding:8px 14px}
+.quote .cprofile{font:.92rem/1.55 var(--display);color:var(--fg-2);max-width:none}
 .quote figcaption b{font-size:1.1rem;color:var(--fg)}
 .subhead{display:grid;gap:16px;margin-top:clamp(56px,7vw,88px);padding-top:28px;border-top:1px solid var(--line)}
 
@@ -607,14 +611,20 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
       <div class="quotes">
         <figure class="quote rv">
           <blockquote><p data-k="tm1">Cavendish mempercepat kinerja tim sales dan accounting kami. Pekerjaan yang biasa dilakukan 3&#8209;4&nbsp;orang sekarang cukup ditangani 1 orang. Kesalahan administrasi juga berkurang 90%, dan penagihan ke customer jadi lebih cepat.</p></blockquote>
-          <figcaption><b>MJP</b><span data-k="tm_c">Klien Cavendish</span></figcaption>
+          <figcaption>
+            <div class="client"><img class="clogo" src="clients/mjp.jpg" alt="Logo PT Mitrajaya Pasopati" width="480" height="290" loading="lazy" decoding="async"><div><b>PT Mitrajaya Pasopati</b><span>MJP · <span data-k="tm_c">Klien Cavendish</span></span></div></div>
+            <p class="cprofile" data-k="tm1p">Distributor produk Sinarmas di Jakarta yang menyuplai air minum Pristine, tisu Livi, dan produk kertas.</p>
+          </figcaption>
         </figure>
         <figure class="quote rv">
           <blockquote><p data-k="tm2">Setelah ada Cavendish, saya tidak perlu lagi menambah tim sales. Kerja tim sales jadi lebih maksimal dan jauh lebih efisien karena semua leads sudah difilter oleh Cavendish.</p></blockquote>
-          <figcaption><b>MKN</b><span data-k="tm_c">Klien Cavendish</span></figcaption>
+          <figcaption>
+            <div class="client"><img class="clogo" src="clients/mkn.jpg" alt="Logo PT Mitra Karya Nusaperdana" width="740" height="281" loading="lazy" decoding="async"><div><b>PT Mitra Karya Nusaperdana</b><span>MKN · <span data-k="tm_c">Klien Cavendish</span></span></div></div>
+            <p class="cprofile" data-k="tm2p">Distributor di Bandung yang berdiri pada 2019. Menyalurkan tisu Livi, kertas HVS, alat tulis kantor, air minum dalam kemasan, dan kantong plastik sampah untuk wilayah Bandung Raya dan Priangan Barat.</p>
+          </figcaption>
         </figure>
       </div>
-      <p class="source" data-k="tm_s">Sumber: keterangan klien, 2026. Angka adalah keterangan klien, bukan hasil audit.</p>
+      <p class="source" data-k="tm_s">Sumber: keterangan klien, 2026. Angka adalah keterangan klien, bukan hasil audit. Profil perusahaan diambil dari keterangan publik masing-masing perusahaan.</p>
     </div>
     <div class="cases" id="kasus">
       <div class="cases-head">
@@ -963,7 +973,9 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
     tm1: "Cavendish has sped up our sales and accounting teams. Work that used to take 3 to 4 people is now handled by just 1. Administrative errors are also down 90%, and collecting from customers is faster.",
     tm2: "Since Cavendish came in, I no longer need to add to the sales team. The team gets more out of its day and works far more efficiently, because every lead is already filtered by Cavendish.",
     tm_c: "Cavendish client",
-    tm_s: "Source: client statements, 2026, translated from Indonesian. Figures are the clients' own statements, not audited results.",
+    tm1p: "A Jakarta distributor of Sinarmas products, supplying Pristine drinking water, Livi tissue and paper products.",
+    tm2p: "A Bandung distributor founded in 2019. It supplies Livi tissue, copy paper, office stationery, bottled drinking water and bin liners across Greater Bandung and West Priangan.",
+    tm_s: "Source: client statements, 2026, translated from Indonesian. Figures are the clients' own statements, not audited results. Company profiles are taken from each company's own public description.",
     q0: "Is Cavendish a software company?",
     a0q: "No. We're an agentic outsourcing company. We provide AI agents that do your admin work, and we supervise them every working day. You don't buy an application and you don't have to learn a new system.",
     /* added with the 2 Dec 2026 redesign */
