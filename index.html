@@ -355,6 +355,29 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
   .nav,.hero-mark,.close-rings{display:none}
   .motion .rv{opacity:1;transform:none}
 }
+
+/* App previews and package prices, 15 December 2026. */
+.app-showcase{display:grid;gap:40px;margin-top:44px;align-items:center}
+.app-copy{display:grid;gap:22px;align-content:start}
+.preview-label{font:700 .85rem/1.4 var(--display);color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
+.app-points{padding-left:1.2em;display:grid;gap:14px;color:var(--fg-2)}
+.phone-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.phone-pair figure{margin:0;min-width:0}
+.phone-pair img{display:block;width:100%;height:auto;border-radius:32px;background:#eef1ec;box-shadow:0 18px 38px rgba(0,0,0,.18)}
+.phone-pair figcaption{font:500 .875rem/1.5 var(--display);margin-top:16px;color:var(--fg-2)}
+.preview-note{font:.875rem/1.6 var(--display);color:var(--fg-3);padding-top:18px;border-top:1px solid var(--line);margin-top:28px}
+.plans{display:grid;gap:18px;margin-top:40px}
+.plan{display:flex;flex-direction:column;gap:24px;padding:30px 24px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--panel);min-width:0}
+.plan h3{font-size:1.5rem;color:var(--accent)}
+.plan dl{margin:0;display:grid;gap:24px}
+.plan dt{font:500 .875rem/1.4 var(--display);color:var(--fg-2);margin-bottom:8px}
+.plan dd{margin:0;font:700 clamp(1.7rem,2.8vw,2.2rem)/1.15 var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.025em}
+.plan .setup dd{font-size:1.3rem}
+.plan .btn{margin-top:auto;width:100%}
+.pricing-note{margin-top:24px;font-size:1rem;color:var(--fg-2)}
+@media(min-width:720px){.plans{grid-template-columns:repeat(3,minmax(0,1fr))}.app-showcase{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px}}
+@media(max-width:400px){.phone-pair{gap:12px}.phone-pair img{border-radius:22px}}
+
 </style>
 </head>
 <body>
@@ -370,10 +393,10 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
     <a class="brand" href="#top" aria-label="Cavendish"><svg aria-hidden="true"><use href="#mark"/></svg><svg class="wm" aria-hidden="true"><use href="#wordmark"/></svg></a>
     <nav class="links" id="menu" aria-label="Utama" data-ka="nav">
       <a href="#kenapa" data-k="navwhy">Kenapa Cavendish</a>
-      <a href="#tim" data-k="nav3">Tim agen</a>
+      <a href="#aplikasi" data-k="navapp">Aplikasi</a>
       <a href="#cara" data-k="nav4">Cara kerja</a>
       <a href="#bukti" data-k="nav2">Bukti</a>
-      <a href="#faq">FAQ</a>
+      <a href="#harga" data-k="navpricing">Harga</a>
       <a class="btn primary m-only" href="https://wa.me/6287782217353?text=Halo%20Cavendish%2C%20saya%20ingin%20menjadwalkan%20sesi%20diagnosis." target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span data-k="navcta">Jadwalkan diagnosis</span></a>
     </nav>
     <div class="nav-right">
@@ -550,17 +573,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
         <div class="rv"><dt data-k="sw3k">Software lainnya?</dt><dd data-k="sw3">Software apa pun yang Anda pakai, agen kami bisa mengerjakannya untuk Anda.</dd></div>
       </dl>
     </div>
-    <div class="sim" id="efisiensi">
-      <div class="stack">
-        <h3 class="h3xl" style="max-width:30ch" data-k="g3t">Efisiensi 12 bulan: Cavendish dibanding dua admin</h3>
-        <p class="muted" data-k="g3l">Biaya Cavendish turun setelah masa setup selesai, lalu tetap rendah setiap bulan. Mulai bulan ke-4, biaya kumulatifnya lebih rendah dari gaji dua admin, dan selisihnya terus melebar.</p>
-      </div>
-      <div class="stat">
-        <div><b>49%</b><small data-k="sv1">lebih hemat di tahun pertama dibanding dua admin</small></div>
-        <div><b>69%</b><small data-k="sv3">biaya bulanan lebih rendah mulai bulan ke-4</small></div>
-      </div>
-      <p class="source" data-k="g3s">Simulasi, bukan data aktual klien. Angka menunjukkan perbandingan, bukan harga. Pembanding: gaji dua admin dengan upah minimum, belum termasuk BPJS, THR, dan lembur, sehingga selisih sebenarnya bisa lebih besar.</p>
-    </div>
+
   </div>
 </section>
 
@@ -711,6 +724,80 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
   </div>
 </section>
 
+
+<!-- App design previews: fictional data, not a release announcement. -->
+<section class="sec on-mist" id="aplikasi" aria-labelledby="app-title">
+  <div class="wrap">
+    <header class="shead rv">
+      <p class="eyebrow plain" data-k="navapp">Aplikasi</p>
+      <h2 class="h2" id="app-title" data-k="app_title">Tim agen Anda, dalam satu tampilan.</h2>
+      <p class="lead" data-k="app_intro">Pratinjau aplikasi mobile Cavendish: lihat kabar tim dan tinjau keputusan yang membutuhkan perhatian Anda.</p>
+    </header>
+    <div class="app-showcase">
+      <div class="app-copy rv">
+        <p class="preview-label" data-k="app_label">Pratinjau desain · iPhone</p>
+        <h3 class="h3xl" data-k="app_heading">Lihat yang perlu Anda putuskan.</h3>
+        <ul class="app-points">
+          <li data-k="app_point1">Beranda merangkum status agen dan usulan yang menunggu keputusan.</li>
+          <li data-k="app_point2">Buka usulan pengiriman untuk melihat rincian sebelum memutuskan.</li>
+          <li data-k="app_point3">Batas wewenang tetap jelas: keputusan berada di tangan orang yang ditunjuk.</li>
+        </ul>
+        <a class="btn ghost" href="#kontak" data-k="app_cta">Diskusikan kebutuhan tim Anda</a>
+      </div>
+      <div class="phone-pair rv">
+        <figure>
+          <img src="assets/mobile-home-preview.png" width="588" height="1244" loading="lazy" decoding="async" alt="Pratinjau beranda iPhone Cavendish dengan status tiga agen dan satu jadwal menunggu keputusan" data-alt-id="Pratinjau beranda iPhone Cavendish dengan status tiga agen dan satu jadwal menunggu keputusan" data-alt-en="Cavendish iPhone Home design preview with three agent statuses and one schedule awaiting a decision">
+          <figcaption data-k="app_home">Beranda · kabar tim dalam satu layar</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/mobile-decision-preview.png" width="588" height="1244" loading="lazy" decoding="async" alt="Pratinjau usulan jadwal pengiriman dengan rincian dan pilihan setuju atau tolak" data-alt-id="Pratinjau usulan jadwal pengiriman dengan rincian dan pilihan setuju atau tolak" data-alt-en="Delivery schedule design preview with details and approve or reject choices">
+          <figcaption data-k="app_decision">Usulan · lihat rincian sebelum memutuskan</figcaption>
+        </figure>
+      </div>
+    </div>
+    <p class="preview-note" data-k="app_note">Pratinjau desain dengan data fiktif. Tampilan ini masih dikembangkan, bukan pengumuman ketersediaan aplikasi. Pencatatan keputusan tidak mengirim instruksi kepada sopir atau pelanggan.</p>
+  </div>
+</section>
+
+
+<!-- Package prices effective 14 December 2026. Planning volumes are not quotas. -->
+<section class="sec on-green pat" id="harga" aria-labelledby="price-title">
+  <div class="wrap">
+    <header class="shead rv">
+      <p class="eyebrow plain" data-k="navpricing">Harga</p>
+      <h2 class="h2" id="price-title" data-k="price_title">Biaya yang jelas untuk tim Anda.</h2>
+      <p class="lead" data-k="price_intro">Tiga pilihan paket, dengan biaya setup satu kali dan biaya layanan bulanan.</p>
+    </header>
+    <div class="plans">
+      <article class="plan rv" aria-labelledby="plan-manzano">
+        <h3 id="plan-manzano">Manzano</h3>
+        <dl>
+          <div><dt data-k="price_monthly">Biaya bulanan</dt><dd>Rp3.500.000</dd></div>
+          <div class="setup"><dt data-k="price_setup">Biaya setup satu kali</dt><dd>Rp5.000.000</dd></div>
+        </dl>
+        <a class="btn ghost" href="https://wa.me/6287782217353?text=Halo%20Cavendish%2C%20saya%20ingin%20membahas%20paket%20Manzano." target="_blank" rel="noopener"><span data-k="price_cta">Bahas paket</span> Manzano</a>
+      </article>
+      <article class="plan rv" aria-labelledby="plan-barangan">
+        <h3 id="plan-barangan">Barangan</h3>
+        <dl>
+          <div><dt data-k="price_monthly">Biaya bulanan</dt><dd>Rp9.000.000</dd></div>
+          <div class="setup"><dt data-k="price_setup">Biaya setup satu kali</dt><dd>Rp7.500.000</dd></div>
+        </dl>
+        <a class="btn ghost" href="https://wa.me/6287782217353?text=Halo%20Cavendish%2C%20saya%20ingin%20membahas%20paket%20Barangan." target="_blank" rel="noopener"><span data-k="price_cta">Bahas paket</span> Barangan</a>
+      </article>
+      <article class="plan rv" aria-labelledby="plan-mysore">
+        <h3 id="plan-mysore">Mysore</h3>
+        <dl>
+          <div><dt data-k="price_monthly">Biaya bulanan</dt><dd>Rp20.000.000</dd></div>
+          <div class="setup"><dt data-k="price_setup">Biaya setup satu kali</dt><dd>Rp15.000.000</dd></div>
+        </dl>
+        <a class="btn ghost" href="https://wa.me/6287782217353?text=Halo%20Cavendish%2C%20saya%20ingin%20membahas%20paket%20Mysore." target="_blank" rel="noopener"><span data-k="price_cta">Bahas paket</span> Mysore</a>
+      </article>
+    </div>
+    <p class="pricing-note" data-k="price_note">Diskusikan ruang lingkup pekerjaan, integrasi, dan kebutuhan tim Anda untuk menentukan paket yang sesuai.</p>
+  </div>
+</section>
+
 <!-- 06 Support -->
 <section class="sec on-deep pat" id="dukungan">
   <div class="wrap">
@@ -845,6 +932,26 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
 
   /* ---------- language: Bahasa Indonesia is in the page, English is this dictionary ---------- */
   var EN = {
+    navapp: "App preview",
+    navpricing: "Pricing",
+    app_title: "Your agent team, in one view.",
+    app_intro: "A preview of the Cavendish mobile app: see team updates and review decisions that need your attention.",
+    app_label: "Design preview · iPhone",
+    app_heading: "See what needs your decision.",
+    app_point1: "Home brings together agent status and proposals awaiting a decision.",
+    app_point2: "Open a delivery proposal and review the details before deciding.",
+    app_point3: "Authority stays clear: decisions belong to the person you appoint.",
+    app_cta: "Discuss your team's needs",
+    app_home: "Home · team updates at a glance",
+    app_decision: "Proposal · review the details before deciding",
+    app_note: "Design previews with fictional data. These screens are in development, not an announcement of app availability. Recording a decision does not send instructions to drivers or customers.",
+    price_monthly: "Monthly service fee",
+    price_setup: "One-time setup fee",
+    price_cta: "Discuss",
+    price_title: "Clear pricing for your team.",
+    price_intro: "Three packages, each with a one-time setup fee and a monthly service fee.",
+    price_note: "Discuss the scope of work, integrations and your team's needs to find the right package.",
+
     cs_t: "Three results from the distributor we run ourselves",
     cs_l: "The results below are statements from management, not audited results.",
     rsrc: "Source: statements from Troy Meat Store management, 2026. Company data is not shown.",
@@ -951,11 +1058,6 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
     gdpn: "About one in six rupiah of logistics cost is administrative work.",
     st1b: "14.29%",
     st2b: "2.30%",
-    g3t: "12-month efficiency: Cavendish versus two admins",
-    g3l: "Cavendish's cost drops once setup is done, then stays low every month. From month 4, its cumulative cost is below the pay of two admins, and the gap keeps widening.",
-    sv1: "saved in year one compared with two admins",
-    sv3: "lower monthly cost from month 4",
-    g3s: "Simulation, not actual client data. The figures show a comparison, not prices. Comparison: the pay of two admins at minimum wage, excluding BPJS, THR and overtime, so the real gap may be larger.",
     ps1: "Built and tested at <strong>Troy Meat Store</strong>",
     ps2: "For logistics companies, FMCG distributors and general trading companies",
     ps3: "Works in any workspace that you already use (WhatsApp, Google Sheets, Slack)",
@@ -1071,6 +1173,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
     lang = l;
     var dict = l === "en" ? EN : ID;
     nodes.forEach(function (n) { var key = n.getAttribute("data-k"); if (dict[key] != null) n.innerHTML = dict[key]; });
+    d.querySelectorAll('[data-alt-id]').forEach(function (n) { n.alt = n.getAttribute('data-alt-' + l); });
     root.lang = l;
     d.getElementById("lang-id").setAttribute("aria-pressed", String(l === "id"));
     d.getElementById("lang-en").setAttribute("aria-pressed", String(l === "en"));
@@ -1171,3 +1274,4 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
 </script>
 </body>
 </html>
+
