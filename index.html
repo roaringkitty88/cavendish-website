@@ -196,17 +196,22 @@ html[lang="en"] .l-en{display:block!important}
 .chips li{font:600 .92rem var(--display);padding:9px 16px;border:1px solid var(--line);border-radius:999px;color:var(--fg-2);display:flex;align-items:center;gap:9px}
 .chips li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
 
-/* Native app screenshots: approved illustrative test build */
+/* Hero backplate: actual iPhone screenshot, decorative and distinct from live work */
+.hero-copy{position:relative;isolation:isolate;min-width:0}
+.hero-copy > :not(.phone-backplate){position:relative;z-index:1}
+.phone-backplate{position:absolute;z-index:0;top:20%;right:0;width:clamp(190px,58%,285px);margin:0;pointer-events:none;user-select:none;border-radius:24px;overflow:hidden;opacity:.32;filter:brightness(.48) saturate(.72);box-shadow:0 24px 72px rgba(0,0,0,.35)}
+.phone-backplate img{display:block;width:100%;height:auto;border-radius:inherit}
+.phone-backplate::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(19,35,32,.24),transparent 48%),linear-gradient(0deg,rgba(19,35,32,.2),transparent 70%)}
+.app-demo-label{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 12px;font:600 .9rem/1.4 var(--display);margin-top:14px;color:var(--mist)}
+.app-demo-label a{text-decoration:underline;text-underline-offset:4px;color:var(--gold-soft)}
+.app-demo-label .preview-label{font:400 .78rem/1.4 var(--display);color:var(--fg-2)}
 .hero .app-preview{min-width:0;display:grid;gap:16px;align-content:center}
-.hero .app-showcase{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(0,1fr);gap:14px;align-items:start}
-.app-shot{margin:0;min-width:0}
-.app-shot a{display:block;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--deep);padding:6px;box-shadow:0 18px 45px rgba(0,0,0,.26)}
-.app-shot img{display:block;width:100%;height:auto;border-radius:var(--r)}
-.app-shot figcaption{font:600 .92rem/1.4 var(--display);color:var(--mist);margin-top:10px}
-.app-shot.phone img{max-width:360px;margin-inline:auto}
+.hero .app-showcase{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start}
 .app-preview .app-slogan{padding-top:14px;border-top:1px solid var(--line);font:700 clamp(1.18rem,1.75vw,1.5rem)/1.3 var(--display);color:var(--mist)}
-.app-shot .preview-label{display:block;font:400 .78rem/1.4 var(--display);color:var(--fg-2);margin-top:5px}
-@media (max-width:559px){.hero .app-showcase{grid-template-columns:minmax(0,1fr);gap:24px}.app-shot.phone{max-width:190px;margin-inline:auto}.hero .wrap{gap:0}.hero-copy{display:contents}.hero-copy .eyebrow{order:0}.hero-copy h1{order:1}.hero-copy .lead{order:2}.hero .app-preview{order:4;margin-top:28px}.hero .ctas{order:3}.hero .facts{order:5}}
+@media (min-width:760px) and (max-width:1019px){.phone-backplate{top:14%;right:5%;width:clamp(240px,33%,290px)}}
+@media (max-width:559px){.hero .wrap{gap:32px}.phone-backplate{top:24%;right:0;width:min(60%,226px);opacity:.26}.hero-copy .facts{margin-top:32px;color:var(--fg-2)}.hero-mark{opacity:.22}.hero .app-preview{margin-top:0}}
+@media (prefers-reduced-motion:reduce){.phone-backplate{transition:none}}
+@media print{.phone-backplate{display:none}}
 /* Package pricing */
 .packages{display:grid;gap:16px;margin-top:40px}
 @media(min-width:760px){.packages{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}}
@@ -412,6 +417,9 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
   </div>
   <div class="wrap">
     <div class="hero-copy">
+      <figure class="phone-backplate" aria-hidden="true">
+        <img src="assets/cavendish-ios-home-20270102.png" alt="" fetchpriority="high" decoding="async">
+      </figure>
       <p class="eyebrow plain" data-k="desc">Outsourcing agentik, dibangun oleh pelaku industri</p>
       <h1 data-k="h1">Kami bukan perusahaan software. <span class="gold">Kami perusahaan outsourcing agentik.</span></h1>
       <p class="lead" data-k="hsub">Kami menyediakan karyawan AI untuk membantu pekerjaan admin harian dalam software yang sudah Anda gunakan. Dasbor Cavendish berfungsi seperti dasbor HR: memantau pekerjaan, aturan, jadwal, dan draf agen yang perlu ditinjau, bukan mengganti sistem operasional Anda.</p>
@@ -424,6 +432,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
         <li data-k="ps2">Untuk perusahaan logistik, distributor FMCG, dan perdagangan umum</li>
         <li data-k="ps3">Bekerja di sistem yang kompatibel, dengan akses yang disetujui</li>
       </ul>
+      <p class="app-demo-label"><a href="assets/cavendish-ios-home-20270102.png" target="_blank" rel="noopener" data-k="app_mobile">Aplikasi mobile</a><span class="preview-label" data-k="apps_note">Pratinjau build uji</span></p>
     </div>
     <div class="app-preview">
       <p class="eyebrow plain" data-k="apps_e">Dasbor manajemen agen</p>
@@ -442,10 +451,6 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
           </ol>
           <footer id="shift-note" data-k="logf">Contoh kegiatan, bukan aktivitas pelanggan aktual.</footer>
         </div>
-        <figure class="app-shot phone">
-          <a href="assets/cavendish-ios-home-20270102.png" target="_blank" rel="noopener"><img src="assets/cavendish-ios-home-20270102.png" alt="Cavendish iPhone" fetchpriority="high" decoding="async"></a>
-          <figcaption><span data-k="app_mobile">Aplikasi mobile</span><span class="preview-label" data-k="apps_note">Pratinjau build uji</span></figcaption>
-        </figure>
       </div>
       <p class="app-slogan" data-k="app_slogan">Satu dasbor untuk mengendalikan seluruh tim agen Anda.</p>
     </div>
