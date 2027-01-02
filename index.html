@@ -145,6 +145,23 @@ h3{font-size:1.2rem;line-height:1.3;letter-spacing:-.01em}
 .motion .beam{animation:sway 11s ease-in-out infinite alternate}
 @keyframes sway{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
 
+/* shift log: the product demo */
+.log{font-family:var(--display);border:1px solid var(--line);border-radius:var(--r-lg);background:rgba(19,35,32,.9);overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.28)}
+.log header{display:flex;justify-content:space-between;align-items:baseline;gap:6px 12px;flex-wrap:wrap;padding:12px;border-bottom:1px solid var(--line)}
+.log header strong{font-weight:700}
+.log header span{color:var(--sage);font-size:.82rem}
+.log ol{list-style:none;padding:6px 0}
+.log li{display:grid;grid-template-columns:43px 84px minmax(0,1fr);gap:8px;padding:9px 12px;font-size:.9rem;line-height:1.45;border-left:3px solid transparent;transition:background-color .4s ease-out,border-color .4s ease-out}
+.log time{font-variant-numeric:tabular-nums;color:var(--gold);font-weight:600}
+.log .who{color:var(--sage)}
+.log li.now{background:rgba(180,155,114,.12);border-left-color:var(--gold)}
+.log footer{padding:12px;border-top:1px solid var(--line);color:var(--sage);font-size:.82rem;line-height:1.5}
+@media(max-width:520px){.log li{grid-template-columns:44px minmax(0,1fr);gap:4px 10px}.log .who,.log li span:last-child{grid-column:2}}
+.log .pause{margin-left:auto;border:1px solid var(--line);background:transparent;border-radius:var(--r);padding:8px 10px;font:600 .8rem var(--display);color:var(--sage);cursor:pointer;min-height:44px}
+@media(prefers-reduced-motion:reduce){.log li{transition:none}.log .pause{display:none}}
+
+
+
 /* 01 problem */
 .stat{display:flex;gap:16px 40px;flex-wrap:wrap}
 .stat div{display:flex;flex-direction:column;gap:4px}
@@ -181,13 +198,14 @@ html[lang="en"] .l-en{display:block!important}
 
 /* Native app screenshots: approved illustrative test build */
 .hero .app-preview{min-width:0;display:grid;gap:16px;align-content:center}
-.hero .app-showcase{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:14px;align-items:start}
+.hero .app-showcase{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(0,1fr);gap:14px;align-items:start}
 .app-shot{margin:0;min-width:0}
 .app-shot a{display:block;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--deep);padding:6px;box-shadow:0 18px 45px rgba(0,0,0,.26)}
 .app-shot img{display:block;width:100%;height:auto;border-radius:var(--r)}
 .app-shot figcaption{font:600 .92rem/1.4 var(--display);color:var(--mist);margin-top:10px}
 .app-shot.phone img{max-width:360px;margin-inline:auto}
-.app-preview .source{padding-top:14px;border-top:1px solid var(--line);color:var(--fg-2)}
+.app-preview .app-slogan{padding-top:14px;border-top:1px solid var(--line);font:700 clamp(1.18rem,1.75vw,1.5rem)/1.3 var(--display);color:var(--mist)}
+.app-shot .preview-label{display:block;font:400 .78rem/1.4 var(--display);color:var(--fg-2);margin-top:5px}
 @media (max-width:559px){.hero .app-showcase{grid-template-columns:minmax(0,1fr);gap:24px}.app-shot.phone{max-width:190px;margin-inline:auto}.hero .wrap{gap:0}.hero-copy{display:contents}.hero-copy .eyebrow{order:0}.hero-copy h1{order:1}.hero-copy .lead{order:2}.hero .app-preview{order:4;margin-top:28px}.hero .ctas{order:3}.hero .facts{order:5}}
 /* Package pricing */
 .packages{display:grid;gap:16px;margin-top:40px}
@@ -408,18 +426,28 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
       </ul>
     </div>
     <div class="app-preview">
-      <p class="eyebrow plain" data-k="apps_e">Dasbor manajemen agen · Pratinjau build uji</p>
+      <p class="eyebrow plain" data-k="apps_e">Dasbor manajemen agen</p>
       <div class="app-showcase">
-        <figure class="app-shot">
-          <a href="assets/cavendish-macos-home-20270102.png" target="_blank" rel="noopener"><img src="assets/cavendish-macos-home-20270102.png" alt="Cavendish macOS" fetchpriority="high" decoding="async"></a>
-          <figcaption>macOS</figcaption>
-        </figure>
+        <div class="log" role="group" aria-labelledby="shift-title" aria-describedby="shift-note">
+          <header><strong id="shift-title" data-k="logt">Contoh jadwal agen</strong><span data-k="logs">Ilustrasi alur harian</span><button type="button" class="pause" id="shift-pause" data-k="log_pause">Jeda animasi</button></header>
+          <ol id="shift">
+            <li><time>07:55</time><span class="who">Operations Admin</span><span data-k="l1">Memeriksa jadwal dan koneksi kerja</span></li>
+            <li><time>08:12</time><span class="who">Sales Admin</span><span data-k="l2">Menyiapkan draf sales order dari PO</span></li>
+            <li><time>08:40</time><span class="who">Accounting Admin</span><span data-k="l3">Menyiapkan pengingat piutang untuk ditinjau</span></li>
+            <li><time>10:05</time><span class="who">Operations Admin</span><span data-k="l4">Meninjau jadwal pengiriman</span></li>
+            <li><time>11:30</time><span class="who">Accounting Admin</span><span data-k="l5">Memeriksa kecocokan invoice dan catatan</span></li>
+            <li><time>13:00</time><span class="who">Sales Admin</span><span data-k="l6">Meminta tinjauan atas perubahan pesanan</span></li>
+            <li><time>15:30</time><span class="who">Operations Admin</span><span data-k="l7">Menyiapkan rekap pengiriman</span></li>
+            <li><time>16:45</time><span class="who">Accounting Admin</span><span data-k="l8">Menyiapkan ringkasan pekerjaan hari ini</span></li>
+          </ol>
+          <footer id="shift-note" data-k="logf">Contoh kegiatan, bukan aktivitas pelanggan aktual.</footer>
+        </div>
         <figure class="app-shot phone">
-          <a href="assets/cavendish-ios-home-20270102.png" target="_blank" rel="noopener"><img src="assets/cavendish-ios-home-20270102.png" alt="Cavendish iPhone" decoding="async"></a>
-          <figcaption>iPhone</figcaption>
+          <a href="assets/cavendish-ios-home-20270102.png" target="_blank" rel="noopener"><img src="assets/cavendish-ios-home-20270102.png" alt="Cavendish iPhone" fetchpriority="high" decoding="async"></a>
+          <figcaption><span data-k="app_mobile">Aplikasi mobile</span><span class="preview-label" data-k="apps_note">Pratinjau build uji</span></figcaption>
         </figure>
       </div>
-      <p class="source" data-k="apps_note">Tampilan build uji dengan data ilustrasi PT Mitra Jaya Pasopati, bukan data operasional pelanggan atau sistem produksi. Belum menunjukkan ketersediaan publik. Klik gambar untuk memperbesar.</p>
+      <p class="app-slogan" data-k="app_slogan">Satu dasbor untuk mengendalikan seluruh tim agen Anda.</p>
     </div>
   </div>
 </section>
@@ -783,6 +811,20 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
 
   /* ---------- language: Bahasa Indonesia is in the page, English is this dictionary ---------- */
   var EN = {
+    app_mobile: "Mobile app",
+    app_slogan: "One dashboard to control your entire team of agents.",
+    logt: "Example agent schedule",
+    logs: "Illustrative daily workflow",
+    log_pause: "Pause animation",
+    l1: "Check work schedules and connections",
+    l2: "Prepare a sales-order draft from a PO",
+    l3: "Prepare a receivables reminder for review",
+    l4: "Review delivery schedules",
+    l5: "Check invoices against records",
+    l6: "Request review of order changes",
+    l7: "Prepare the delivery recap",
+    l8: "Prepare the day’s work summary",
+    logf: "Example activities, not actual customer activity.",
     navprice: "Pricing",
     price_e: "Investment",
     price_t: "Agentic outsourcing packages.",
@@ -790,8 +832,8 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
     price_m: "per month",
     price_s: "One-time setup fee",
     price_note: "Starting package rates. Work scope, AI-model usage, integrations and additional costs (if any) are clarified before agreement.",
-    apps_e: "Agent management dashboard · Test-build preview",
-    apps_note: "Test-build screens using illustrative PT Mitra Jaya Pasopati data, not customer operational data or production systems. They do not indicate public availability. Select an image to enlarge.",
+    apps_e: "Agent management dashboard",
+    apps_note: "Illustrative test build",
     cs_t: "Three results from the distributor we run ourselves",
     cs_l: "The results below are management-reported, not audited or guaranteed outcomes.",
     rsrc: "Source: statements from Local Meat Store company in Jakarta management, 2026. Company data is not shown.",
@@ -975,6 +1017,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
     var dict = l === "en" ? EN : ID;
     nodes.forEach(function (n) { var key = n.getAttribute("data-k"); if (dict[key] != null) n.innerHTML = dict[key]; });
     root.lang = l;
+    if (typeof syncShift === "function") syncShift();
     d.getElementById("lang-id").setAttribute("aria-pressed", String(l === "id"));
     d.getElementById("lang-en").setAttribute("aria-pressed", String(l === "en"));
     d.querySelectorAll("[data-ka]").forEach(function (n) {
@@ -1001,6 +1044,34 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:spac
   setLang(saved);
   d.getElementById("lang-id").addEventListener("click", function () { setLang("id"); });
   d.getElementById("lang-en").addEventListener("click", function () { setLang("en"); });
+
+  /* ---------- illustrative shift log: rotate the highlighted row ---------- */
+  var items = d.querySelectorAll("#shift li"), cur = 0;
+  var pause = d.getElementById("shift-pause");
+  var reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  var paused = false, shiftTimer = null;
+  function syncShift() {
+    if (!pause) return;
+    pause.textContent = lang === "en" ? (paused ? "Resume animation" : "Pause animation") : (paused ? "Lanjutkan animasi" : "Jeda animasi");
+    pause.setAttribute("aria-pressed", String(paused));
+    pause.hidden = reduced.matches || !motion;
+  }
+  function stopShift() { if (shiftTimer !== null) clearInterval(shiftTimer); shiftTimer = null; }
+  function runShift() {
+    stopShift();
+    if (!items.length || paused || reduced.matches || !motion) return;
+    items[cur].classList.add("now");
+    shiftTimer = setInterval(function () {
+      if (d.hidden) return;
+      items[cur].classList.remove("now"); cur = (cur + 1) % items.length; items[cur].classList.add("now");
+    }, 2200);
+  }
+  pause.addEventListener("click", function () { paused = !paused; syncShift(); runShift(); });
+  if (reduced.addEventListener) reduced.addEventListener("change", function () {
+    items.forEach(function (item) { item.classList.remove("now"); });
+    syncShift(); runShift();
+  });
+  syncShift(); runShift();
 
   /* ---------- dot-matrix icons ---------- */
   var ICONS = {
